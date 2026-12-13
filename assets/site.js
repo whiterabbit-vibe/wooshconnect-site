@@ -1,4 +1,4 @@
-// TwoPort website, shared by every page. Each part runs only when its
+// Woosh Connect website, shared by every page. Each part runs only when its
 // section is on the page.
 (function () {
   document.documentElement.classList.add('js');
@@ -98,7 +98,7 @@
 
   // ---- Moments (PLAN.md "Moments"): the light the apps play at the moments
   // that matter, in the apps' own look (2026-10-26): a milky disc of light
-  // opens at the TwoPort icon with a band of colour at its rim that carries
+  // opens at the Woosh Connect icon with a band of colour at its rim that carries
   // on after it; the screen under it goes soft and comes back into focus
   // last. Here: Connected the first time the demo comes into view, a glow at
   // the icon each time a file crosses, and "All sent" for a scene's files.
@@ -301,7 +301,7 @@
     var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
     var packet = document.getElementById('packet');
     var caption = document.getElementById('caption');
-    // The menu bar names the app in front, so TwoPort's own window never reads as Finder.
+    // The menu bar names the app in front, so Woosh Connect's own window never reads as Finder.
     var menuApp = document.getElementById('menu-app');
     var cap = { title: document.getElementById('cap-title'), desc: document.getElementById('cap-desc'), count: document.getElementById('cap-count') };
     var DUR = 8000, N = tabs.length, idx = 0, current = 1, timer = null, visible = true;
@@ -588,7 +588,7 @@
     });
   }
 
-  // ---- Everything TwoPort does: the count comes from the list itself, and
+  // ---- Everything Woosh Connect does: the count comes from the list itself, and
   // one button opens or closes every detail.
   var fgrid = document.getElementById('fgrid');
   if (fgrid) {
@@ -814,7 +814,7 @@
   };
 
   // Where a visitor came from, for counting which posts bring signups:
-  // twoport.app/?ref=reddit saves "website:reddit" with their waitlist entry.
+  // wooshconnect.com/?ref=reddit saves "website:reddit" with their waitlist entry.
   // Just a short word from the link, nothing about the visitor; kept for the
   // visit so it survives going from one page to another before signing up.
   var ref = (new URLSearchParams(location.search).get('ref') || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 32);
@@ -852,9 +852,9 @@
     }) }).then(function (r) {
       busy(btn, false);
       if (r.status === 201) confirmed(wl, "You're on the list!",
-        [["We'll email ", email, ' once, when TwoPort is out. Nothing else.']].concat(founder ? [['Your ', '$9 founder price', ' is held for you. You pay only at launch.']] : []),
+        [["We'll email ", email, ' once, when Woosh Connect is out. Nothing else.']].concat(founder ? [['Your ', '$9 founder price', ' is held for you. You pay only at launch.']] : []),
         'Add another email');
-      else if (r.status === 409) confirmed(wl, "You're already on the list.", [['', email, " is on it. We'll email you when TwoPort is out."]], 'Use a different email');
+      else if (r.status === 409) confirmed(wl, "You're already on the list.", [['', email, " is on it. We'll email you when Woosh Connect is out."]], 'Use a different email');
       else formSay(msg, "That didn't go through. Check the email and try again.");
     }).catch(function () { busy(btn, false); formSay(msg, "Couldn't reach the waitlist. Check your connection and try again."); });
   });

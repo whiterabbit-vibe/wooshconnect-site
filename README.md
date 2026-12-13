@@ -1,19 +1,21 @@
-# TwoPort website
+# Woosh Connect website
 
 Static pages sharing `assets/site.css` and `assets/site.js`:
 
 - `index.html`: the landing page. One promise, the demo (real recordings), every feature as a recorded card, price and waitlist in one card, six questions.
 - `features.html`: every feature, grouped, with a line on how each works (moved off the home page in v12).
-- `compare.html`: TwoPort next to AirDrop/Quick Share and the other Android-to-Mac apps, and what they charge.
-- `android-file-transfer-mac.html`: the first answer page (marketing plan §2): one real search answered fully, free ways first, TwoPort as the easy option, dated. `android-file-transfer-not-working-mac.html` is the second. Next ones follow the same layout (`.legal.answer`, an Article JSON-LD, a sitemap entry, a footer link only for the most important).
+- `compare.html`: Woosh Connect next to AirDrop/Quick Share and the other Android-to-Mac apps, and what they charge.
+- `android-file-transfer-mac.html`: the first answer page (marketing plan §2): one real search answered fully, free ways first, Woosh Connect as the easy option, dated. `android-file-transfer-not-working-mac.html` is the second. Next ones follow the same layout (`.legal.answer`, an Article JSON-LD, a sitemap entry, a footer link only for the most important).
 - `requests.html`: the feature-request board (vote or suggest).
 
-Live at **https://twoport.app**, served by GitHub Pages from the public repo `whiterabbit-vibe/twoport-site` (this repo stays private). To publish: commit, then run `tools/deploy-website.sh`.
+Live at **https://wooshconnect.com**, served by GitHub Pages from the public repo `whiterabbit-vibe/wooshconnect-site` (this repo stays private). To publish: commit, then run `tools/deploy-website.sh`.
+
+**twoport.app (the name before 2026-12-13)** stays online for copies of the apps made before the rename: `tools/build-legacy-site.py` builds it from this folder. It serves `appcast.xml`, `revoked-keys.json`, `pair`, `buy`, `thanks`, `android`, `assets/` and `.well-known/` unchanged; every other page sends visitors to the same address on wooshconnect.com. The deploy script pushes it to `whiterabbit-vibe/twoport-site`. See `store/rebrand-woosh-connect.md`.
 
 ## Before it goes live
 
-- **Download and checkout.** Live since 2026-12-09: the Mac download and Google Play buttons, and the $19 checkout in `buy.html` (`PRODUCT`; the first 100 buyers get $9 through the Supabase `launch-offer` function). The Mac app's Buy button opens twoport.app/buy, and Dodo returns buyers to `thanks.html` with their key.
-- **Google Play.** `android.html` (twoport.app/android) says "on its way" until `LIVE = true`; the Mac app's first-run pairing and `pair.html` link there. Switch it on the day the Play listing is public.
+- **Download and checkout.** Live since 2026-12-09: the Mac download and Google Play buttons, and the $19 checkout in `buy.html` (`PRODUCT`; the first 100 buyers get $9 through the Supabase `launch-offer` function). The Mac app's Buy button opens wooshconnect.com/buy, and Dodo returns buyers to `thanks.html` with their key.
+- **Google Play.** `android.html` (wooshconnect.com/android) says "on its way" until `LIVE = true`; the Mac app's first-run pairing and `pair.html` link there. Switch it on the day the Play listing is public.
 - **Social preview.** The home page has a 1200×630 card (`assets/og.png`); the other pages use the app icon.
 
 ## Search (SEO)
@@ -27,7 +29,7 @@ Live at **https://twoport.app**, served by GitHub Pages from the public repo `wh
 
 ## Pages the apps rely on
 
-- `pair.html`: where a phone's own camera lands when it scans the Mac's pairing code (`https://twoport.app/pair#…`). It never reads the part after `#` (the pairing secret) and drops it from the address bar.
+- `pair.html`: where a phone's own camera lands when it scans the Mac's pairing code (`https://twoport.app/pair#…` from today's Macs, which the legacy site serves; `https://wooshconnect.com/pair#…` later). It never reads the part after `#` (the pairing secret) and drops it from the address bar.
 - `android.html`: the Android app (Google Play once live).
 - `buy.html`, `thanks.html`: checkout and the key after paying.
 - `revoked-keys.json`: `{"ids": [...]}`, ids of free/gifted `TP1-` keys that were passed around. The Mac app reads it about once a week and pauses a listed key. To cancel one: add its id (printed by `tools/license/issue-license.swift`, and in `~/.twoport/issued-licences.csv`), commit, deploy.
@@ -47,7 +49,7 @@ Live at **https://twoport.app**, served by GitHub Pages from the public repo `wh
 - The demo stage is plain HTML/CSS: five scenes (Photos on your Mac, Phone to Mac, Mac to phone, Copy and paste, Back up photos) whose animations run only while the stage has `.play`. `show(i)` in `site.js` restarts a scene; the chip order is the play order, `data-scene` picks the scene and `data-caption` is the one line shown with it. It plays on its own until the visitor picks a chip, then stays on their choice. Photos are drawn SVG symbols (`p1`–`p8`), not stock images.
 - The Mac is a MacBook: lid with the notch in the menu bar, the keyboard deck drawn with a 3D `rotateX` (keys are a gradient grid, not elements), and the front lip. Silver in light mode, space black in dark (`--alu*`, `--key` tokens).
 - Up to 900px wide the stage stacks: the Mac full width, the phone below on the right, the caption beside it with previous/next and swipe; the chips become a sideways row. Tables turn into one card per row up to 640px (cells labelled from the header by the script); the benchmark shows two rows until "Show all".
-- Clipboard section: a 7s CSS loop (select a link on the phone → Copy → it crosses → ⌘V into a Mac email → top of the history). Always connected: one MacBook, three phones; the USB one gets a solid cable, the Wi-Fi ones flowing dotted lines (an SVG overlay, `.mm-links`, stretched with `preserveAspectRatio="none"` and `non-scaling-stroke`), and the Mac's TwoPort menu lists all three. Class names are global: the lines are `.wl`, not `.air` (that's the demo's Wi-Fi label, and its transform moved them).
+- Clipboard section: a 7s CSS loop (select a link on the phone → Copy → it crosses → ⌘V into a Mac email → top of the history). Always connected: one MacBook, three phones; the USB one gets a solid cable, the Wi-Fi ones flowing dotted lines (an SVG overlay, `.mm-links`, stretched with `preserveAspectRatio="none"` and `non-scaling-stroke`), and the Mac's Woosh Connect menu lists all three. Class names are global: the lines are `.wl`, not `.air` (that's the demo's Wi-Fi label, and its transform moved them).
 - Sections alternate bands so they read apart: grey page, white `band-surface`, tinted `band-tint` (Pricing), navy `band-deep` (Early access). Inside a white band, cards switch to the page grey.
-- Don't describe the product as the phone "inside" the Mac: it reads as screen mirroring, which TwoPort doesn't do (the FAQ says so).
+- Don't describe the product as the phone "inside" the Mac: it reads as screen mirroring, which Woosh Connect doesn't do (the FAQ says so).
 - Speeds are measured (USB ≈ 30 MB/s; home Wi-Fi 5.7–9.7 MB/s in PLAN.md's test logs). Don't add numbers that weren't measured.

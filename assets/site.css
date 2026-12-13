@@ -1,4 +1,4 @@
-/* TwoPort website v6, shared by every page. Two colours with a job each: blue is the Mac side,
+/* Woosh Connect website v6, shared by every page. Two colours with a job each: blue is the Mac side,
    green is the phone side — the same two colours as the app icon. Light only (v11): the dark
    version followed the phone's dark mode, and on a phone the dark Mac and phone drawings were
    hard to make out. "only light" also keeps Chrome's automatic dark theme off. */
@@ -93,7 +93,7 @@ p { margin: 0; }
 /* The Mac: a MacBook seen from the front (v12, 2026-10-20, from the Moments
    prototype): a dark lid with its notch, an evening wallpaper (drawn by
    site.js on the canvas; the gradient is the no-JS fallback), a dark menu
-   bar with TwoPort's own white icon, and the slim front of the base. */
+   bar with Woosh Connect's own white icon, and the slim front of the base. */
 .mac { display: grid; justify-items: center; max-width: 100%; min-width: 0; }
 .lid { width: 100%; aspect-ratio: 16 / 10.4; border-radius: 1.6em 1.6em .5em .5em; padding: .85em .85em 1.15em; background: #16181D; box-shadow: inset 0 0 0 1px #2B2F37, var(--shadow); position: relative; z-index: 2; }
 .notch { position: absolute; left: 50%; top: 0; width: 11%; height: 2.2em; transform: translateX(-50%); background: #000; border-radius: 0 0 .7em .7em; z-index: 8; }
@@ -119,7 +119,7 @@ p { margin: 0; }
 
 /* Moments (PLAN.md "Moments"): the light the apps play at the moments that
    matter, as in the demo that started it (2026-10-26): a milky disc of light
-   opens at the TwoPort icon with a thin band of colour at its rim (Mac blue
+   opens at the Woosh Connect icon with a thin band of colour at its rim (Mac blue
    and phone green, through sky, cyan and mint) that keeps travelling after
    the disc fades; the screen under it goes soft, like a lens out of focus,
    and comes back into focus last. Files come out of the light out of focus
@@ -640,7 +640,7 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem 2.6rem; color: v
 @keyframes cdPop { 0%, 32% { transform: translate(-50%, -50%) scale(.8); opacity: 0; } 36%, 50% { transform: translate(-50%, -50%); opacity: 1; } 54%, 100% { opacity: 0; transform: translate(-50%, -50%); } }
 
 /* Always connected: one Mac, three phones — two on Wi-Fi (dotted, flowing)
-   and one on a USB cable (solid). The Mac's TwoPort menu lists all three. */
+   and one on a USB cable (solid). The Mac's Woosh Connect menu lists all three. */
 .multi { container-type: inline-size; }
 .mm { font-size: clamp(6px, 1.9cqi, 12px); display: grid; justify-items: center; }
 .mm-mac { width: 58%; }
@@ -687,7 +687,7 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem 2.6rem; color: v
 .tricks-next { margin-top: clamp(4.5rem, 9vw, 7rem); }
 #clipboard, #connected { scroll-margin-top: 80px; }
 
-/* Everything TwoPort does. The collapsed list already names every feature
+/* Everything Woosh Connect does. The collapsed list already names every feature
    with its plan; opening a line only says how it works. Each line carries a
    little Mac (blue) + phone (green) glyph showing which way it goes. */
 .ftools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .9rem 1.4rem; margin-bottom: 1.1rem; }
@@ -746,7 +746,7 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem 2.6rem; color: v
 .founder span { font-size: .9rem; line-height: 1.4; color: var(--ink); }
 .plan .list b { font-weight: 600; }
 
-/* Demo scene 1: the real TwoPort Browser's layout (toolbar, phone header with
+/* Demo scene 1: the real Woosh Connect Browser's layout (toolbar, phone header with
    the encryption badge and storage bar, Phones + Quick Access sidebar),
    with a staged phone. */
 .b-tool { gap: .7em; }

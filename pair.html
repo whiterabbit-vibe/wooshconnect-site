@@ -5,10 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="only light">
 <meta name="robots" content="noindex">
-<title>Pair with TwoPort</title>
+<title>Pair with Woosh Connect</title>
 <meta name="referrer" content="no-referrer">
 <!-- Where a phone's own camera lands when it scans the Mac's pairing code
-     (PairingQRView.swift: https://twoport.app/pair#<code>). The code after
+     (PairingQRView.swift). The Mac still makes https://twoport.app/pair#<code>,
+     because phones already out there accept only that host; the legacy
+     twoport.app site serves this same page (tools/build-legacy-site.py).
+     Later Macs make https://wooshconnect.com/pair#<code>. The code after
      # never reaches this server and the page never reads it; it's dropped
      from the address bar and history straight away. -->
 <script>
@@ -24,7 +27,7 @@
 
 <header class="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="./"><img src="assets/app-icon.png" alt="" width="28" height="28">TwoPort</a>
+    <a class="brand" href="./"><img src="assets/app-icon.png" alt="" width="28" height="28">Woosh Connect</a>
     <nav class="nav-links" aria-label="Sections">
       <a href="./#demo">What it does</a>
       <a href="./#pricing">Pricing</a>
@@ -37,37 +40,37 @@
 <main id="top">
   <section class="page-hero">
     <div class="wrap">
-      <a class="back" href="./">← TwoPort home</a>
+      <a class="back" href="./">← Woosh Connect home</a>
       <span class="kicker">Pairing</span>
-      <h1>Scan this code from TwoPort</h1>
-      <p class="lede">That's the pairing code your Mac shows. Your camera can't pair by itself: TwoPort on this phone does it.</p>
+      <h1>Scan this code from Woosh Connect</h1>
+      <p class="lede">That's the pairing code your Mac shows. Your camera can't pair by itself: Woosh Connect on this phone does it.</p>
     </div>
   </section>
 
   <section class="wrap legal">
     <h2>On an Android phone</h2>
     <ol>
-      <li>Get TwoPort from Google Play (free).</li>
+      <li>Get Woosh Connect from Google Play (free).</li>
       <li>Open it and tap <strong>Scan code</strong>.</li>
       <li>Point it at the code on your Mac. That's it.</li>
     </ol>
   </section>
 
   <section class="wrap">
-    <div class="cta-row"><a class="btn btn-primary" href="android.html">Get TwoPort on Google Play</a></div>
+    <div class="cta-row"><a class="btn btn-primary" href="android.html">Get Woosh Connect on Google Play</a></div>
   </section>
 
   <section class="wrap legal">
     <h2 id="iphone">On an iPhone</h2>
-    <p>TwoPort's phone app is for Android. From an iPhone you can still send photos to the Mac with <strong>Quick Send</strong>: on the Mac, click TwoPort in the menu bar, choose Quick Send, and scan that code with the iPhone's camera.</p>
+    <p>Woosh Connect's phone app is for Android. From an iPhone you can still send photos to the Mac with <strong>Quick Send</strong>: on the Mac, click Woosh Connect in the menu bar, choose Quick Send, and scan that code with the iPhone's camera.</p>
   </section>
 </main>
 
 <footer>
   <div class="wrap foot">
-    <a class="brand" href="./"><img src="assets/app-icon.png" alt="" width="24" height="24" style="width:24px;height:24px">TwoPort</a>
+    <a class="brand" href="./"><img src="assets/app-icon.png" alt="" width="24" height="24" style="width:24px;height:24px">Woosh Connect</a>
     <nav aria-label="Footer"><a href="./#demo">What it does</a><a href="./#pricing">Pricing</a><a href="compare.html">Compare apps</a><a href="requests.html">Feature requests</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a><a href="press.html">Press</a></nav>
-    <span>© 2026 TwoPort</span>
+    <span>© 2026 Woosh Connect</span>
   </div>
 </footer>
 

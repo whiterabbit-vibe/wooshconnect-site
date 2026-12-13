@@ -5,17 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="only light">
 <meta name="robots" content="noindex">
-<title>Buy TwoPort</title>
-<!-- The Mac app's Buy button opens twoport.app/buy, so the checkout link
+<title>Buy Woosh Connect</title>
+<!-- The Mac app's Buy button opens wooshconnect.com/buy (twoport.app/buy from
+     Macs before the rename: the legacy site serves this same page), so the checkout link
      lives here and can change without an app update. PRODUCT = the live
-     "TwoPort for Mac" pdt_… from Dodo; the page itself is what shows
+     "Woosh Connect for Mac" pdt_… from Dodo; the page itself is what shows
      if the redirect doesn't run, and what crawlers and AI assistants read.
-     twoport.app/buy?test goes to Dodo's test checkout instead (test cards;
+     wooshconnect.com/buy?test goes to Dodo's test checkout instead (test cards;
      its keys only work in Debug builds). After paying, Dodo sends people to
-     twoport.app/thanks with the key. Anything else in the address (e.g.
+     wooshconnect.com/thanks with the key. Anything else in the address (e.g.
      ?email=… from a launch email) is passed on to the checkout. -->
 <script>
-  // Live "TwoPort for Mac". Empty = no redirect, and the page shows.
+  // Live "Woosh Connect for Mac". Empty = no redirect, and the page shows.
   var PRODUCT = "pdt_0NpNVgDzJ6oGmlAXGcAbG";
   var TEST_PRODUCT = "pdt_0NpNV3YjWl3tXCnGPa3Ub";
   // The launch offer ($9 for the first 100 buyers, LAUNCH9 applied for them) lives in the
@@ -26,7 +27,7 @@
   (function () {
     var q = new URLSearchParams(location.search);
     var test = q.has('test');
-    // Which post brought the buyer (twoport.app/?ref=reddit-macapps, kept for the visit by
+    // Which post brought the buyer (wooshconnect.com/?ref=reddit-macapps, kept for the visit by
     // site.js). It goes on the payment as metadata "ref", so Dodo's payments list shows
     // which posts sell. Buys from inside the Mac app carry none.
     var ref = q.get('ref') || '';
@@ -43,7 +44,7 @@
     q.forEach(function (v, k) { u.searchParams.set(k, v); });
     // Last, so a crafted link can't send the buyer (and their key) elsewhere.
     u.searchParams.set('quantity', '1');
-    u.searchParams.set('redirect_url', 'https://twoport.app/thanks');
+    u.searchParams.set('redirect_url', 'https://wooshconnect.com/thanks');
     location.replace(u.toString());
   })();
 </script>
@@ -57,7 +58,7 @@
 
 <header class="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="./"><img src="assets/app-icon.png" alt="" width="28" height="28">TwoPort</a>
+    <a class="brand" href="./"><img src="assets/app-icon.png" alt="" width="28" height="28">Woosh Connect</a>
     <nav class="nav-links" aria-label="Sections">
       <a href="./#demo">What it does</a>
       <a href="./#pricing">Pricing</a>
@@ -70,31 +71,31 @@
 <main id="top">
   <section class="page-hero">
     <div class="wrap">
-      <a class="back" href="./">← TwoPort home</a>
+      <a class="back" href="./">← Woosh Connect home</a>
       <span class="kicker">Buy</span>
-      <h1>Buy TwoPort for Mac</h1>
+      <h1>Buy Woosh Connect for Mac</h1>
       <p class="lede">$19 once, for up to 3 of your Macs. Every feature is free for the first 7 days.</p>
     </div>
   </section>
 
   <section class="wrap legal">
     <p>Checkout should open by itself. If it doesn't, <a href="https://pgltzghipfepvdniibpl.supabase.co/functions/v1/launch-offer">open the checkout</a>.</p>
-    <p>Have a question? <a href="mailto:contact@twoport.app">contact@twoport.app</a></p>
+    <p>Have a question? <a href="mailto:contact@wooshconnect.com">contact@wooshconnect.com</a></p>
   </section>
 
   <section class="wrap">
     <div class="closing">
       <h2>From your <span class="phone-word">phone</span> to your <span class="mac-word">Mac</span>, and back.</h2>
-      <div class="cta-row"><a class="btn btn-primary" href="./#download">Download TwoPort</a></div>
+      <div class="cta-row"><a class="btn btn-primary" href="./#download">Download Woosh Connect</a></div>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap foot">
-    <a class="brand" href="./"><img src="assets/app-icon.png" alt="" width="24" height="24" style="width:24px;height:24px">TwoPort</a>
+    <a class="brand" href="./"><img src="assets/app-icon.png" alt="" width="24" height="24" style="width:24px;height:24px">Woosh Connect</a>
     <nav aria-label="Footer"><a href="./#demo">What it does</a><a href="./#pricing">Pricing</a><a href="compare.html">Compare apps</a><a href="requests.html">Feature requests</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a><a href="press.html">Press</a></nav>
-    <span>© 2026 TwoPort</span>
+    <span>© 2026 Woosh Connect</span>
   </div>
 </footer>
 
