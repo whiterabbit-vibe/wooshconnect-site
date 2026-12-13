@@ -508,10 +508,10 @@
     show(0);
   }
 
-  // ---- Every feature, recorded (v12): each card's clip loads the first time
-  // it comes into view and plays only while it's on screen. Reduced motion:
-  // posters only.
-  var fclips = Array.prototype.slice.call(document.querySelectorAll('.fclip video[data-src]'));
+  // ---- Every feature, recorded (v12): each card's clip (and the home page's
+  // `video.lazy` clips) loads the first time it comes into view and plays only
+  // while it's on screen. Reduced motion: posters only.
+  var fclips = Array.prototype.slice.call(document.querySelectorAll('.fclip video[data-src], video.lazy[data-src]'));
   if (fclips.length && 'IntersectionObserver' in window && !reduced) {
     var fcSeen = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
