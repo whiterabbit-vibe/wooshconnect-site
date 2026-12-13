@@ -158,26 +158,24 @@
  ]
 }
 </script>
+<link rel="preload" as="image" href="assets/clips/tomac-mac.jpg" fetchpriority="high">
 </head>
-<body class="l">
+<body class="v3">
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="laptop" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M2 18.5h20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
     <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.5 10.5V7.5a3.5 3.5 0 017 0v3" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
-    <symbol id="qr" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2v2h-2zM14 18h2v2h-2zM18 18h2v2h-2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
-    <symbol id="wifi" viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0119 0M5.5 12.5a9.5 9.5 0 0113 0M8.7 16a5 5 0 016.6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="19.3" r="1.4" fill="currentColor"/></symbol>
-    <symbol id="hotspot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M8.2 15.8a5.4 5.4 0 010-7.6M15.8 8.2a5.4 5.4 0 010 7.6M5.3 18.7a9.5 9.5 0 010-13.4M18.7 5.3a9.5 9.5 0 010 13.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="grid4" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="13" y="4" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="4" y="13" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="13" y="13" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="backup" viewBox="0 0 24 24"><path d="M12 3.5v10M8 9.8l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 14.5v3.5A2 2 0 006 20h12a2 2 0 002-2v-3.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="clip" viewBox="0 0 24 24"><rect x="5.5" y="4.5" width="13" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 4.5h6v2.5H9z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
     <symbol id="bolt" viewBox="0 0 24 24"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
-    <symbol id="stack" viewBox="0 0 24 24"><rect x="3" y="7" width="12" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="9" y="3" width="12" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
-    <symbol id="bell" viewBox="0 0 24 24"><path d="M6 16.5V11a6 6 0 0112 0v5.5l1.5 2h-15z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M10 20.5a2 2 0 004 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
-    <symbol id="battery" viewBox="0 0 24 24"><rect x="2.5" y="7" width="17" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="5" y="9.5" width="9" height="5" rx="1" fill="currentColor"/><path d="M21.5 10.5v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
-    <symbol id="link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
-    <symbol id="resume" viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 11-2.2-5.3M19.5 4.5v4h-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 9.2v5.6l4.5-2.8z" fill="currentColor"/></symbol>
-    <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.5 12.3l3 3 6-6.3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="apple" viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.9-1.1-2.9-4.2zM13.9 5.3c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.4-.6 3.1-1.5z" fill="currentColor"/></symbol>
-    <symbol id="play" viewBox="0 0 24 24"><path d="M4.5 3.2l11 8.8-11 8.8z" fill="currentColor"/><path d="M15.5 12l3.8-3 1.9 1.5c.9.7.9 2.3 0 3l-1.9 1.5z" fill="currentColor" opacity=".7"/></symbol>
+    <symbol id="wifi" viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0119 0M5.5 12.5a9.5 9.5 0 0113 0M8.7 16a5 5 0 016.6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="19.3" r="1.4" fill="currentColor"/></symbol>
+    <symbol id="cloud" viewBox="0 0 48 32"><path d="M13 28h23a9 9 0 001.5-17.9A12 12 0 0014.2 9 9.5 9.5 0 0013 28z" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="sysbar" viewBox="0 0 44 14"><path d="M3 9.5a7 7 0 0110 0M5.5 12a3.4 3.4 0 015 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M18 12.5h2v-2h-2zM21.5 12.5h2v-4h-2zM25 12.5h2v-6h-2z" fill="currentColor"/><rect x="30.5" y="3.5" width="11" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="32" y="5" width="7" height="5" rx="1" fill="currentColor"/></symbol>
   </defs>
 </svg>
 
@@ -190,144 +188,225 @@
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn btn-primary" href="#download">Download</a>
+    <a class="btn btn-primary btn-nav" href="#download"><svg><use href="#apple"/></svg>Download</a>
   </div>
 </header>
 
 <main id="top">
-  <section class="l-hero">
+  <!-- HERO: two real recordings (phone → Mac, Mac → phone) play in sync; a token flies between the screens at the moment the file leaves (site.js "hero"). -->
+  <section class="h">
+    <div class="wrap h-text">
+      <a class="h-chip" href="#faq-rename"><span class="dot"></span>TwoPort is now Woosh Connect<span aria-hidden="true">→</span></a>
+      <h1>Android to Mac, in a <span class="h-woosh">woosh<svg viewBox="0 0 200 24" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="h-ul" x1="0" x2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#22C55E"/></linearGradient></defs><path d="M4 16 C 60 4, 140 4, 196 12" pathLength="1"/></svg></span>.</h1>
+      <p class="lede">Move photos, videos and files between your Android phone and your Mac. Over your Wi-Fi, your phone's hotspot or a cable. No cloud, no account.</p>
+      <div class="stores" id="get">
+        <a class="mac-btn" href="https://github.com/whiterabbit-vibe/wooshconnect-site/releases/download/mac/WooshConnect.dmg"><svg aria-hidden="true"><use href="#apple"/></svg><span><small>Free for 7 days</small>Download for Mac</span></a>
+        <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.twoport.android"><img src="assets/badges/google-play.png" alt="Get it on Google Play" width="200" height="77"></a>
+      </div>
+      <p class="fine h-fine"><span class="launch-off">Free for 7 days, then $19 once</span><span class="launch-on" hidden>Free for 7 days, then <s>$19</s> $9 for the first 100 buyers</span> · macOS 14+ · Android 8+</p>
+      <p class="fine android-note">Open wooshconnect.com on your Mac to get the Mac app.</p>
+    </div>
+
     <div class="wrap">
-      <div class="l-hero-text">
-        <p class="l-eyebrow"><span class="phone-word">Android</span> <span aria-hidden="true">+</span> <span class="mac-word">Mac</span></p>
-        <h1>Your Android phone and your Mac, finally working together.</h1>
-        <p class="lede">See your phone's photos and files on your Mac, send files both ways, back up in one click, and copy on one to paste on the other. Over your own Wi-Fi, your phone's hotspot or a cable. No cloud, no account.</p>
-        <div class="cta-row">
-          <a class="btn btn-primary btn-lg" href="https://github.com/whiterabbit-vibe/wooshconnect-site/releases/download/mac/WooshConnect.dmg"><svg><use href="#apple"/></svg>Download for Mac</a>
-          <a class="btn btn-android btn-lg" href="https://play.google.com/store/apps/details?id=app.twoport.android"><svg><use href="#play"/></svg>Get it on Google Play</a>
+      <div class="h-stage" id="hero" aria-label="A real recording: a photo goes from the phone to the Mac, then a PDF from the Mac to the phone">
+        <div class="h-mac">
+          <div class="mbp">
+            <div class="mbp-lid"><div class="mbp-screen" data-screen="mac">
+              <video class="hv on" data-scene="0" muted playsinline preload="auto" poster="assets/clips/tomac-mac.jpg" src="assets/clips/tomac-mac.mp4" width="1280" height="832"></video>
+              <video class="hv" data-scene="1" muted playsinline preload="none" poster="assets/clips/tophone-mac.jpg" data-src="assets/clips/tophone-mac.mp4" width="1280" height="832"></video>
+              <span class="mbp-notch"></span>
+            </div></div>
+            <div class="mbp-hinge"></div><div class="mbp-base"></div>
+          </div>
         </div>
-        <p class="fine"><b>Free for 7 days</b>, then <span class="launch-off">$19 once</span><span class="launch-on" hidden><s>$19</s> $9 once for the first 100 buyers</span>. macOS 14 or later · Android 8 or later.</p>
+        <div class="h-phone">
+          <div class="droid">
+            <span class="droid-btn vol"></span><span class="droid-btn pwr"></span>
+            <div class="droid-body"><div class="droid-glass"><div class="droid-screen" data-screen="phone">
+              <div class="droid-status"><span>9:41</span><svg class="droid-sys"><use href="#sysbar"/></svg></div>
+              <span class="droid-cam"></span>
+              <div class="droid-media">
+                <video class="hv on" data-scene="0" muted playsinline preload="auto" poster="assets/clips/tomac-phone.jpg" src="assets/clips/tomac-phone.mp4" width="360" height="804"></video>
+                <video class="hv" data-scene="1" muted playsinline preload="none" poster="assets/clips/tophone-phone.jpg" data-src="assets/clips/tophone-phone.mp4" width="360" height="804"></video>
+              </div>
+            </div></div></div>
+          </div>
+        </div>
+        <svg class="woosh" aria-hidden="true">
+          <defs>
+            <linearGradient id="wg" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#22C55E"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+            <clipPath id="tok-clip"><rect x="-22" y="-22" width="44" height="44" rx="10"/></clipPath>
+          </defs>
+          <path class="track" d=""/>
+          <path class="trail" d="" stroke="url(#wg)"/>
+          <circle class="land" r="6"/>
+          <g class="token"><g class="tok-in">
+            <rect x="-25" y="-25" width="50" height="50" rx="12" fill="#fff"/>
+            <image class="tok-photo" href="assets/clips/token-photo.jpg" x="-22" y="-22" width="44" height="44" clip-path="url(#tok-clip)"/>
+            <g class="tok-pdf"><rect x="-22" y="-22" width="44" height="44" rx="10" fill="#F4F6FA"/><path d="M-8 -12h11l6 6v18h-17z" fill="#fff" stroke="#E5484D" stroke-width="2" stroke-linejoin="round"/><text x="0" y="17" text-anchor="middle" font-family="Geist Mono, monospace" font-size="8" font-weight="600" fill="#E5484D">PDF</text></g>
+          </g></g>
+        </svg>
+        <span class="chip chip-wifi"><i></i>Connected · Wi-Fi</span>
+        <span class="chip chip-lock"><svg><use href="#lock"/></svg>End-to-end encrypted</span>
+        <span class="chip chip-xfer"><span class="xfer-text">Sending to MacBook Pro</span><i class="xfer-bar"><b></b></i></span>
       </div>
-      <div class="l-shot" aria-hidden="true">
-        <div class="l-mac"><div class="l-mac-screen"><video class="lazy" muted playsinline loop autoplay preload="metadata" poster="assets/clips/browse-mac.jpg" data-src="assets/clips/browse-mac.mp4"></video></div><div class="l-mac-lip"></div></div>
-        <div class="l-phone"><img src="assets/clips/browse-phone.jpg" alt=""></div>
-      </div>
+      <p class="h-caption"><span class="rec"></span><span id="hero-cap">Real recording · a photo shared from a Galaxy Z Fold7 lands on the Mac</span></p>
     </div>
   </section>
 
-  <section class="l-facts" aria-label="In short">
+  <!-- PROOF: real numbers only. -->
+  <section class="proof" aria-label="In numbers">
     <div class="wrap">
-      <ul>
-        <li><svg><use href="#lock"/></svg><span><b>Private</b> Straight from phone to Mac, encrypted</span></li>
-        <li><svg><use href="#wifi"/></svg><span><b>Wi-Fi, hotspot or cable</b> Pair once, it connects by itself</span></li>
-        <li><svg><use href="#check"/></svg><span><b>Pay once</b> No subscription, up to 3 Macs</span></li>
+      <ul class="proof-row">
+        <li data-reveal><b><span data-count="25">25</span><small> MB/s</small></b><span>over a USB cable, measured</span></li>
+        <li data-reveal style="--d:70ms"><b><small>about </small><span data-count="4" data-from="1">4</span>×</b><span>faster with a cable than Wi-Fi</span></li>
+        <li data-reveal style="--d:140ms"><b><span data-count="0">0</span></b><span>uploads. No cloud, no account</span></li>
+        <li data-reveal style="--d:210ms"><a href="features.html"><b><span data-count="32">32</span></b><span>features, each one recorded →</span></a></li>
       </ul>
     </div>
   </section>
 
-  <section id="what" class="section l-what">
+  <!-- SHOWCASE: four real recordings, one at a time (site.js "showcase"). -->
+  <section id="what" class="section show">
     <div class="wrap">
-      <div class="head center"><h2>Everything between your phone and your Mac.</h2><p class="lede">Four things you'll use every day. Each clip is a real recording on a MacBook and an Android phone.</p></div>
-
-      <article class="l-row">
-        <div class="l-panel blue"><div class="l-mac small"><div class="l-mac-screen"><video class="lazy" muted playsinline loop preload="none" poster="assets/clips/browse-mac.jpg" data-src="assets/clips/browse-mac.mp4"></video></div></div></div>
-        <div class="l-copy">
-          <p class="l-kick blue">Browse</p>
-          <h3>Your whole phone, in a window on your Mac.</h3>
-          <p>Camera, Downloads, WhatsApp, every folder. Search the whole phone, play a video straight from it, and drag out the photos you want.</p>
-          <ul class="list">
-            <li>Search every photo, video and file</li>
-            <li>Watch videos without copying them first</li>
-            <li>Drag out, or ⌘C on the phone and ⌘V in Finder</li>
-          </ul>
+      <div class="head center" data-reveal><p class="eyebrow"><i class="blue"></i>What it does</p><h2>Everything between your phone and your Mac.</h2><p class="lede">Real recordings on a MacBook and an Android phone.</p></div>
+      <div class="show-tabs" role="tablist" aria-label="What Woosh Connect does" data-reveal>
+        <button class="show-tab blue" role="tab" aria-selected="true" aria-controls="show-panel" id="st-0" data-tab="0"><svg><use href="#grid4"/></svg>Browse<i class="prog"><b></b></i></button>
+        <button class="show-tab blue" role="tab" aria-selected="false" aria-controls="show-panel" id="st-1" data-tab="1" tabindex="-1"><svg><use href="#backup"/></svg>Back up<i class="prog"><b></b></i></button>
+        <button class="show-tab green" role="tab" aria-selected="false" aria-controls="show-panel" id="st-2" data-tab="2" tabindex="-1"><svg><use href="#clip"/></svg>Copy and paste<i class="prog"><b></b></i></button>
+        <button class="show-tab green" role="tab" aria-selected="false" aria-controls="show-panel" id="st-3" data-tab="3" tabindex="-1"><svg><use href="#bolt"/></svg>Faster by cable<i class="prog"><b></b></i></button>
+      </div>
+      <div class="show-panel" id="show-panel" role="tabpanel" aria-labelledby="st-0" data-reveal>
+        <div class="show-copy">
+          <article class="sc on" data-tab="0">
+            <p class="eyebrow"><i class="blue"></i>Browse</p>
+            <h3>Your whole phone, in a window on your Mac.</h3>
+            <p>Camera, Downloads, WhatsApp, every folder. Search it, play videos straight from it, drag out what you want.</p>
+            <ul class="list"><li>Search every photo, video and file</li><li>Watch videos without copying them first</li><li>⌘C on the phone, ⌘V in Finder</li></ul>
+            <a class="link" href="features.html#your-phone-on-your-mac">More about browsing →</a>
+          </article>
+          <article class="sc" data-tab="1">
+            <p class="eyebrow"><i class="blue"></i>Back up</p>
+            <h3>Back up your phone in one click.</h3>
+            <p>Only what's new since last time: photos, videos, documents, any folder you pick.</p>
+            <ul class="list"><li>Photos keep the day they were taken</li><li>A folder for each month, or your own</li><li>Nothing is copied twice</li></ul>
+            <a class="link" href="features.html#back-up">More about backup →</a>
+          </article>
+          <article class="sc" data-tab="2">
+            <p class="eyebrow"><i class="green"></i>Copy and paste</p>
+            <h3>Copy on one, paste on the other.</h3>
+            <p>Copy an address on your Mac, paste it into a chat on your phone. Or the other way round.</p>
+            <ul class="list"><li>Text, links, photos and screenshots</li><li>Clipboard history on your Mac</li><li>Passwords never cross</li></ul>
+            <a class="link" href="features.html#copy-and-paste">More about copy and paste →</a>
+          </article>
+          <article class="sc" data-tab="3">
+            <p class="eyebrow"><i class="green"></i>Cable</p>
+            <h3>Plug in for about four times the speed.</h3>
+            <p>Click Use USB once. Unplug any time and it carries on over Wi-Fi.</p>
+            <ul class="list"><li>About 25 MB/s, measured</li><li>No Wi-Fi? Your phone's hotspot works too</li><li>A big batch picks up where it stopped</li></ul>
+            <a class="link" href="features.html#always-connected">More about connecting →</a>
+          </article>
         </div>
-      </article>
-
-      <article class="l-row rev">
-        <div class="l-panel green"><div class="l-phone small"><video class="lazy" muted playsinline loop preload="none" poster="assets/clips/tomac-phone.jpg" data-src="assets/clips/tomac-phone.mp4"></video></div></div>
-        <div class="l-copy">
-          <p class="l-kick green">Send</p>
-          <h3>Files both ways, in a second.</h3>
-          <p>On your phone, tap Share and choose Woosh Connect: it's in your Mac's Downloads. On your Mac, right-click any file and send it to your phone.</p>
-          <ul class="list">
-            <li>Photos, videos, documents, any file</li>
-            <li>See what's moving and how fast, stop any time</li>
-            <li>About 4× faster with a USB cable</li>
-          </ul>
+        <div class="show-stage">
+          <div class="ss on blue" data-tab="0"><div class="mbp"><div class="mbp-lid"><div class="mbp-screen"><video muted playsinline preload="none" poster="assets/clips/browse-mac.jpg" data-src="assets/clips/browse-mac.mp4"></video><span class="mbp-notch"></span></div></div><div class="mbp-hinge"></div><div class="mbp-base"></div></div></div>
+          <div class="ss blue" data-tab="1"><div class="mbp"><div class="mbp-lid"><div class="mbp-screen"><video muted playsinline preload="none" poster="assets/clips/backup-mac.jpg" data-src="assets/clips/backup-mac.mp4"></video><span class="mbp-notch"></span></div></div><div class="mbp-hinge"></div><div class="mbp-base"></div></div></div>
+          <div class="ss pair green" data-tab="2">
+            <div class="mbp"><div class="mbp-lid"><div class="mbp-screen"><video muted playsinline preload="none" poster="assets/clips/copy-mac.jpg" data-src="assets/clips/copy-mac.mp4"></video><span class="mbp-notch"></span></div></div><div class="mbp-hinge"></div><div class="mbp-base"></div></div>
+            <div class="droid"><span class="droid-btn vol"></span><span class="droid-btn pwr"></span><div class="droid-body"><div class="droid-glass"><div class="droid-screen" style="--status-bg:#F3F2F7"><div class="droid-status"><span>9:41</span><svg class="droid-sys"><use href="#sysbar"/></svg></div><span class="droid-cam"></span><div class="droid-media"><video muted playsinline preload="none" poster="assets/clips/copy-phone.jpg" data-src="assets/clips/copy-phone.mp4"></video></div></div></div></div></div>
+          </div>
+          <div class="ss pair green" data-tab="3">
+            <div class="mbp"><div class="mbp-lid"><div class="mbp-screen"><video muted playsinline preload="none" poster="assets/clips/usb-mac.jpg" data-src="assets/clips/usb-mac.mp4"></video><span class="mbp-notch"></span></div></div><div class="mbp-hinge"></div><div class="mbp-base"></div></div>
+            <div class="droid"><span class="droid-btn vol"></span><span class="droid-btn pwr"></span><div class="droid-body"><div class="droid-glass"><div class="droid-screen"><div class="droid-status"><span>9:41</span><svg class="droid-sys"><use href="#sysbar"/></svg></div><span class="droid-cam"></span><div class="droid-media"><video muted playsinline preload="none" poster="assets/clips/usb-phone.jpg" data-src="assets/clips/usb-phone.mp4"></video></div></div></div></div></div>
+            <svg class="usb" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path class="usb-lead" d="M2 6 C 30 6, 30 34, 60 34 L 98 34"/><path class="usb-pulse" d="M2 6 C 30 6, 30 34, 60 34 L 98 34" pathLength="1"/></svg>
+          </div>
         </div>
-      </article>
-
-      <article class="l-row">
-        <div class="l-panel blue"><div class="l-mac small"><div class="l-mac-screen"><video class="lazy" muted playsinline loop preload="none" poster="assets/clips/backup-mac.jpg" data-src="assets/clips/backup-mac.mp4"></video></div></div></div>
-        <div class="l-copy">
-          <p class="l-kick blue">Back up</p>
-          <h3>Back up your phone in one click.</h3>
-          <p>Woosh Connect copies only what's new since last time: photos, videos, documents, any folder you pick. Nothing is copied twice.</p>
-          <ul class="list">
-            <li>Photos keep the day they were taken</li>
-            <li>A folder for each month, or your own</li>
-            <li>You choose which kinds of files and folders</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="l-row rev">
-        <div class="l-panel green"><div class="l-phone small"><video class="lazy" muted playsinline loop preload="none" poster="assets/clips/copy-phone.jpg" data-src="assets/clips/copy-phone.mp4"></video></div></div>
-        <div class="l-copy">
-          <p class="l-kick green">Copy and paste</p>
-          <h3>Copy on one, paste on the other.</h3>
-          <p>Copy an address on your Mac and paste it into a chat on your phone, or the other way round. Text, links, photos and screenshots.</p>
-          <ul class="list">
-            <li>Clipboard history on your Mac</li>
-            <li>Passwords never cross</li>
-            <li>Off until you turn it on</li>
-          </ul>
-        </div>
-      </article>
+      </div>
     </div>
   </section>
 
-  <section id="more" class="section band-surface l-more">
+  <!-- BENTO: small drawn visuals, each plays once when it comes into view. -->
+  <section id="more" class="section bento-wrap">
     <div class="wrap">
-      <div class="head center"><h2>And the little things.</h2><p class="lede">The details that make it feel like one device.</p></div>
-      <ul class="l-tiles">
-        <li><span class="ico green"><svg><use href="#bolt"/></svg></span><h3>Faster with a cable</h3><p>Plug in for about four times the speed. Unplug any time and it carries on over Wi-Fi.</p></li>
-        <li><span class="ico blue"><svg><use href="#hotspot"/></svg></span><h3>No Wi-Fi? Use your hotspot</h3><p>Join your phone's hotspot from your Mac. On a train or in a hotel, and files don't use mobile data.</p></li>
-        <li><span class="ico green"><svg><use href="#stack"/></svg></span><h3>Several phones, one Mac</h3><p>Yours, a work phone, the family's. Each one shows up by name.</p></li>
-        <li><span class="ico blue"><svg><use href="#bell"/></svg></span><h3>Ring your phone</h3><p>Can't find it? Ring it from your Mac, even when it's on silent.</p></li>
-        <li><span class="ico green"><svg><use href="#battery"/></svg></span><h3>Battery on your Mac</h3><p>Your phone's battery level, right in the Mac's menu bar.</p></li>
-        <li><span class="ico blue"><svg><use href="#link"/></svg></span><h3>Links, both ways</h3><p>Send a web page from one to the other and it opens in the browser there.</p></li>
-        <li><span class="ico green"><svg><use href="#qr"/></svg></span><h3>Quick Send for friends</h3><p>A friend sends you photos from their phone's browser. No app needed, iPhones too.</p></li>
-        <li><span class="ico blue"><svg><use href="#resume"/></svg></span><h3>Picks up after a break</h3><p>If the Wi-Fi drops halfway, a big batch carries on from where it stopped.</p></li>
-      </ul>
-      <p class="l-center"><a class="btn btn-quiet btn-lg" href="features.html">See every feature in action<svg><use href="#arrow"/></svg></a></p>
+      <div class="head center" data-reveal><p class="eyebrow"><i class="green"></i>The little things</p><h2>And the little things.</h2><p class="lede">The details that make two devices feel like one.</p></div>
+      <div class="bento">
+        <article class="bt bt-6" data-reveal>
+          <div class="bv bv-hot" aria-hidden="true">
+            <span class="hot-phone"><svg><use href="#phone"/></svg><i></i><i></i><i></i></span>
+            <span class="hot-line"></span>
+            <span class="hot-mac"><svg><use href="#laptop"/></svg></span>
+            <span class="mini-chip">Mobile data used: <b>0 MB</b></span>
+          </div>
+          <h3>No Wi-Fi? Use your hotspot.</h3><p>On a train or in a hotel, join your phone's hotspot from your Mac. Files don't use mobile data.</p>
+        </article>
+        <article class="bt bt-3" data-reveal style="--d:70ms">
+          <div class="bv bv-ring" aria-hidden="true"><span class="ring-phone"><svg><use href="#phone"/></svg></span><i class="arc a1"></i><i class="arc a2"></i></div>
+          <h3>Ring your phone.</h3><p>Rings for 30 seconds, even on silent.</p>
+        </article>
+        <article class="bt bt-3" data-reveal style="--d:140ms">
+          <div class="bv bv-batt" aria-hidden="true"><div class="menubar-slice"><img src="assets/menubar-icon.png" alt=""><span>Galaxy Z Fold7</span><b>82%</b><span class="batt"><i></i></span></div></div>
+          <h3>Battery on your Mac.</h3><p>Your phone's battery, in the menu bar.</p>
+        </article>
+        <article class="bt bt-4" data-reveal>
+          <div class="bv bv-phones" aria-hidden="true">
+            <div class="srow on"><svg><use href="#phone"/></svg><span>Galaxy Z Fold7<small>On Wi-Fi</small></span><b>✓</b></div>
+            <div class="srow"><svg><use href="#phone"/></svg><span>Galaxy A50<small>On Wi-Fi</small></span></div>
+            <div class="srow add"><b>+</b><span>Pair a Phone…</span></div>
+          </div>
+          <h3>Several phones, one Mac.</h3><p>Yours, a work phone, the family's. Each one shows up by name.</p>
+        </article>
+        <article class="bt bt-4" data-reveal style="--d:70ms">
+          <div class="bv bv-link" aria-hidden="true"><span class="lk-mac"><svg><use href="#laptop"/></svg></span><span class="lk-pill">wooshconnect.com</span><span class="lk-phone"><svg><use href="#phone"/></svg></span></div>
+          <h3>Links, both ways.</h3><p>Open a web page on the other device.</p>
+        </article>
+        <article class="bt bt-4" data-reveal style="--d:140ms">
+          <div class="bv bv-qr" aria-hidden="true"><span class="qr"><i></i></span><span class="qs-card"><small>Quick Send</small><b>Send to Mac</b></span></div>
+          <h3>Quick Send for friends.</h3><p>They scan a code and send photos from the browser. No app needed, iPhones too.</p>
+        </article>
+        <article class="bt bt-6" data-reveal>
+          <div class="bv bv-resume" aria-hidden="true">
+            <div class="rs-top"><span>412 photos</span><b class="rs-state"><em class="s1">Copying</em><em class="s2">Wi-Fi dropped</em><em class="s3">Carrying on</em><em class="s4">Done</em></b></div>
+            <div class="rs-bar"><i></i></div>
+          </div>
+          <h3>Picks up after a break.</h3><p>If the Wi-Fi drops halfway, a big batch carries on where it stopped.</p>
+        </article>
+        <article class="bt bt-6" data-reveal style="--d:70ms">
+          <div class="bv bv-lock" aria-hidden="true"><span class="lk-screen"><svg class="lk-ico"><use href="#lock"/></svg></span><div class="lk-xfer"><span>Moving now</span><i><b></b></i></div></div>
+          <h3>Keeps going when screens lock.</h3><p>Lock your phone or your Mac. The transfer carries on.</p>
+        </article>
+      </div>
+      <p class="l-center"><a class="btn btn-quiet btn-lg" href="features.html">See all 32 features in action<svg><use href="#arrow"/></svg></a></p>
     </div>
   </section>
 
-  <section id="how" class="section l-how">
+  <!-- PRIVATE: one picture, three short points. -->
+  <section class="section priv">
     <div class="wrap">
-      <div class="head center"><h2>Set up in a minute.</h2><p class="lede">Pair once. After that, your phone and Mac find each other by themselves.</p></div>
-      <ol class="l-steps">
-        <li><span class="l-num">1</span><h3>Get it for Mac</h3><p>Every feature free for 7 days, no card. macOS 14 Sonoma or later.</p><a class="link" href="https://github.com/whiterabbit-vibe/wooshconnect-site/releases/download/mac/WooshConnect.dmg">Download for Mac →</a></li>
-        <li><span class="l-num">2</span><h3>Get the phone app</h3><p>Free on Google Play, for any phone with Android 8 or later.</p><a class="link green" href="https://play.google.com/store/apps/details?id=app.twoport.android">Get it on Google Play →</a></li>
-        <li><span class="l-num">3</span><h3>Scan once</h3><p>Scan the code your Mac shows with the phone app. That's it: from then on they connect on their own.</p></li>
+      <div class="head center" data-reveal><p class="eyebrow on-dark"><i class="green"></i>Private by design</p><h2>Your files take the short way.</h2><p class="lede">Straight from your phone to your Mac. Nothing is uploaded, and there's no account.</p></div>
+      <div class="priv-diagram" data-reveal aria-hidden="true">
+        <span class="pd-dev pd-mac"><svg><use href="#laptop"/></svg></span>
+        <span class="pd-line"><i class="pd-tok"></i><span class="pd-lock"><svg><use href="#lock"/></svg></span></span>
+        <span class="pd-dev pd-phone"><svg><use href="#phone"/></svg></span>
+        <span class="pd-cloud"><svg viewBox="0 0 48 32"><use href="#cloud"/></svg><i></i><small>No cloud</small></span>
+      </div>
+      <ul class="priv-points" data-reveal><li>Encrypted end to end</li><li>Only to the Mac you paired</li><li>No ads, no tracking</li></ul>
+    </div>
+  </section>
+
+  <!-- SETUP: a timeline. -->
+  <section id="how" class="section setup">
+    <div class="wrap">
+      <div class="head center" data-reveal><p class="eyebrow"><i class="blue"></i>How it works</p><h2>Set up in a minute.</h2><p class="lede">Pair once. After that, they find each other by themselves.</p></div>
+      <ol class="steps" data-reveal>
+        <li><div class="st-vis"><img class="st-icon" src="assets/app-icon.png" alt="" width="64" height="64"></div><span class="st-num">1</span><h3>Get it for Mac.</h3><p>Every feature free for 7 days, no card. macOS 14 or later.</p><a class="link" href="https://github.com/whiterabbit-vibe/wooshconnect-site/releases/download/mac/WooshConnect.dmg">Download for Mac →</a></li>
+        <li><div class="st-vis"><a class="play-badge sm" href="https://play.google.com/store/apps/details?id=app.twoport.android"><img src="assets/badges/google-play.png" alt="Get it on Google Play" width="200" height="77"></a></div><span class="st-num">2</span><h3>Get the phone app.</h3><p>Free on Google Play, for Android 8 or later.</p></li>
+        <li><div class="st-vis"><span class="mini-phone"><span class="qr big"><i></i></span></span></div><span class="st-num">3</span><h3>Scan once.</h3><p>Scan the code your Mac shows. From then on they connect on their own.</p></li>
       </ol>
-    </div>
-  </section>
-
-  <section class="section band-deep l-private">
-    <div class="wrap">
-      <div class="head center"><h2>Private by design.</h2><p class="lede">Your photos and files are yours. They go from your phone to your Mac and nowhere else.</p></div>
-      <ul class="l-promises">
-        <li><svg><use href="#lock"/></svg><h3>Straight to your Mac</h3><p>Files travel directly between your phone and your Mac, encrypted, and only to the Mac you paired.</p></li>
-        <li><svg><use href="#wifi"/></svg><h3>Nothing uploaded</h3><p>No cloud and no account. Nothing about your files is ever stored on a server.</p></li>
-        <li><svg><use href="#check"/></svg><h3>No ads, no tracking</h3><p>The apps don't show ads and don't track what you do.</p></li>
-      </ul>
     </div>
   </section>
 
   <section id="pricing" class="section band-tint">
     <div class="wrap">
-      <div class="head center"><h2>Try it free. Pay once.</h2><p class="lede">7 days of everything, then $19 once for up to 3 Macs. No subscription.</p></div>
+      <div class="head center" data-reveal><p class="eyebrow"><i class="blue"></i>Pricing</p><h2>Try it free. Pay once.</h2><p class="lede">7 days of everything, then $19 once for up to 3 Macs. No subscription.</p></div>
       <span id="early-access"></span>
       <div class="early buy" id="download">
         <div class="buy-info">
@@ -339,16 +418,16 @@
             <li>Free updates for all of Woosh Connect 1</li>
             <li>Help by email for as long as you use it</li>
           </ul>
-          <div class="cta-row"><a class="btn btn-quiet" href="buy">Buy Woosh Connect</a></div>
+          <a class="btn btn-primary btn-lg btn-block" href="buy">Buy Woosh Connect</a><a class="link quiet-link" href="https://github.com/whiterabbit-vibe/wooshconnect-site/releases/download/mac/WooshConnect.dmg">or start the free trial →</a>
         </div>
         <div class="get-apps">
           <h3>Get Woosh Connect on both</h3>
           <div>
-            <a class="btn btn-primary" href="https://github.com/whiterabbit-vibe/wooshconnect-site/releases/download/mac/WooshConnect.dmg">Download for Mac</a>
+            <a class="mac-btn" href="https://github.com/whiterabbit-vibe/wooshconnect-site/releases/download/mac/WooshConnect.dmg"><svg aria-hidden="true"><use href="#apple"/></svg><span><small>Free for 7 days</small>Download for Mac</span></a>
             <p class="fine">macOS 14 Sonoma or later. Every feature free for 7 days, no card.</p>
           </div>
           <div>
-            <a class="btn btn-android" href="https://play.google.com/store/apps/details?id=app.twoport.android">Get it on Google Play</a>
+            <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.twoport.android"><img src="assets/badges/google-play.png" alt="Get it on Google Play" width="200" height="77"></a>
             <p class="fine">Android 8 or later. The phone app is free.</p>
           </div>
           <p class="fine">Open Woosh Connect on your Mac and scan the code it shows with your phone.</p>
@@ -383,7 +462,19 @@
         <details><summary>Is it private?</summary><p>Yes. Files go straight from your phone to your Mac, encrypted. Nothing is uploaded and there's no account.</p></details>
         <details><summary>Which phones and Macs?</summary><p>Any phone with Android 8 or later, and a Mac with macOS 14 Sonoma or later.</p></details>
         <details><summary>Does it work with iPhone?</summary><p>The app is for Android. An iPhone can still send photos and text to your Mac with Quick Send, from its web browser.</p></details>
-        <details><summary>Is this the app called TwoPort?</summary><p>Yes. TwoPort is now called Woosh Connect. It's the same app, and TwoPort licence keys keep working.</p></details>
+        <details id="faq-rename"><summary>Is this the app called TwoPort?</summary><p>Yes. TwoPort is now called Woosh Connect. It's the same app, and TwoPort licence keys keep working.</p></details>
+      </div>
+    </div>
+  </section>
+  <section class="section final">
+    <svg class="streaks" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="sk" x1="0" x2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#22C55E"/></linearGradient></defs><path d="M-50 330 C 300 260, 700 120, 1250 60" pathLength="1"/><path d="M-50 380 C 400 300, 800 200, 1250 140" pathLength="1"/><path d="M-50 280 C 250 230, 650 80, 1250 10" pathLength="1"/></svg>
+    <div class="wrap final-in" data-reveal>
+      <img class="final-icon" src="assets/app-icon.png" alt="" width="88" height="88">
+      <h2>Try it free for 7 days.</h2>
+      <p class="lede">Every feature, no card. The phone app is free.</p>
+      <div class="stores">
+        <a class="mac-btn" href="https://github.com/whiterabbit-vibe/wooshconnect-site/releases/download/mac/WooshConnect.dmg"><svg aria-hidden="true"><use href="#apple"/></svg><span><small>Free for 7 days</small>Download for Mac</span></a>
+        <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.twoport.android"><img src="assets/badges/google-play.png" alt="Get it on Google Play" width="200" height="77"></a>
       </div>
     </div>
   </section>
@@ -393,8 +484,9 @@
   <div class="wrap foot">
     <a class="brand" href="#top"><img src="assets/app-icon.png" alt="" width="24" height="24" style="width:24px;height:24px">Woosh Connect</a>
     <nav aria-label="Footer"><a href="features.html">Features</a><a href="#pricing">Pricing</a><a href="compare.html">Compare apps</a><a href="android-file-transfer-mac.html">Android File Transfer for Mac</a><a href="requests.html">Feature requests</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a><a href="press.html">Press</a></nav>
-    <span>© 2026 Woosh Connect · Demo photos from <a href="https://unsplash.com">Unsplash</a></span>
+    <span>© 2026 Woosh Connect · Formerly TwoPort · Made for Android 8+ and macOS 14+</span>
   </div>
+  <div class="wrap foot-legal"><span>Demo photos from <a href="https://unsplash.com">Unsplash</a>. Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
 </footer>
 
 <script src="assets/site.js"></script>

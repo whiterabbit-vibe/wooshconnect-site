@@ -954,3 +954,229 @@
     });
   });
 })();
+
+// ===== Home page v3 (2026-12-14): reveal on scroll, nav state, proof count-up, the hero's
+// synced recordings with the "woosh" between the screens, the tabbed showcase. =====
+(function () {
+  var root = document.documentElement;
+  root.classList.add('js');
+  if (/Android/i.test(navigator.userAgent)) root.classList.add('is-android');
+  var reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hasIO = 'IntersectionObserver' in window;
+
+  // ---- Reveal on scroll (and the count-up inside what's revealed).
+  function countUp(el) {
+    var to = +el.dataset.count, from = +(el.dataset.from || 0), t0 = null;
+    if (reduced || to === from) { el.textContent = to; return; }
+    function step(t) {
+      if (!t0) t0 = t;
+      var p = Math.min(1, (t - t0) / 800), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(from + (to - from) * e);
+      if (p < 1) requestAnimationFrame(step);
+    }
+    el.textContent = from; requestAnimationFrame(step);
+  }
+  var revealEls = document.querySelectorAll('[data-reveal]');
+  if (hasIO && revealEls.length) {
+    var rio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('is-in');
+        e.target.querySelectorAll('[data-count]').forEach(countUp);
+        rio.unobserve(e.target);
+      });
+    }, { rootMargin: '0px 0px -6% 0px' });
+    revealEls.forEach(function (el) { rio.observe(el); });
+  } else revealEls.forEach(function (el) { el.classList.add('is-in'); });
+
+  // Bento tiles replay their little animation on hover.
+  document.querySelectorAll('.bt').forEach(function (t) {
+    t.addEventListener('mouseenter', function () {
+      if (reduced || !t.classList.contains('is-in')) return;
+      t.classList.remove('is-in'); void t.offsetWidth; t.classList.add('is-in');
+    });
+  });
+
+  // ---- Nav: a hairline once the page has scrolled.
+  var nav = document.querySelector('.nav');
+  if (nav) {
+    var onScroll = function () { nav.classList.toggle('scrolled', window.scrollY > 8); };
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  }
+
+  function load(v) { if (!v.getAttribute('src') && v.dataset.src) { v.src = v.dataset.src; v.load(); } }
+  function play(v) { load(v); var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+
+  // ---- Hero: two real recordings, each a synced Mac + phone pair. At the moment the file
+  // leaves (cue, seconds on the Mac clip), a token flies along an arc between the screens.
+  var hero = document.getElementById('hero');
+  if (hero) (function () {
+    var scenes = [
+      { cue: 3.0, from: 'phone', fromAt: [0.42, 0.62], toAt: [0.50, 0.24], token: 'photo',
+        sending: 'Sending to MacBook Pro', done: '✓ lighthouse-at-dusk.jpg arrived',
+        caption: 'Real recording · a photo shared from a Galaxy Z Fold7 lands on the Mac' },
+      { cue: 3.9, from: 'mac', fromAt: [0.86, 0.44], toAt: [0.50, 0.32], token: 'pdf',
+        sending: 'Boarding pass.pdf → Galaxy Z Fold7', done: '✓ Boarding pass.pdf sent',
+        caption: 'Real recording · a PDF sent from the Mac arrives on the phone' }
+    ];
+    var macV = hero.querySelectorAll('.h-mac video'), phV = hero.querySelectorAll('.h-phone video');
+    var macScr = hero.querySelector('[data-screen="mac"]'), phScr = hero.querySelector('.h-phone .droid-media');
+    var svg = hero.querySelector('.woosh'), track = svg.querySelector('.track'), trail = svg.querySelector('.trail');
+    var land = svg.querySelector('.land'), tok = svg.querySelector('.token'), tokIn = svg.querySelector('.tok-in');
+    var grad = svg.querySelector('#wg'), stops = grad.querySelectorAll('stop');
+    var chip = hero.querySelector('.chip-xfer'), chipText = chip.querySelector('.xfer-text'), cap = document.getElementById('hero-cap');
+    var cur = 0, fired = false, inView = false, raf = 0, geo = null;
+
+    function pt(r, s, at) { return [r.left - s.left + r.width * at[0], r.top - s.top + r.height * at[1]]; }
+    function layout() {
+      var s = hero.getBoundingClientRect(), m = macScr.getBoundingClientRect(), p = phScr.getBoundingClientRect();
+      svg.setAttribute('viewBox', '0 0 ' + s.width + ' ' + s.height);
+      var sc = scenes[cur];
+      var a = pt(sc.from === 'phone' ? p : m, s, sc.fromAt), b = pt(sc.from === 'phone' ? m : p, s, sc.toAt);
+      var top = Math.min(a[1], b[1]) - s.height * 0.30;
+      var c1 = [a[0] + (b[0] - a[0]) * 0.1, top], c2 = [b[0] - (b[0] - a[0]) * 0.1, top];
+      var d = 'M' + a.join(' ') + ' C ' + c1.join(' ') + ', ' + c2.join(' ') + ', ' + b.join(' ');
+      track.setAttribute('d', d); trail.setAttribute('d', d);
+      grad.setAttribute('x1', a[0]); grad.setAttribute('x2', b[0]);
+      var fromCol = sc.from === 'phone' ? '#22C55E' : '#2563EB', toCol = sc.from === 'phone' ? '#2563EB' : '#22C55E';
+      stops[0].setAttribute('stop-color', fromCol); stops[1].setAttribute('stop-color', toCol);
+      land.setAttribute('stroke', toCol);
+      svg.classList.toggle('pdf', sc.token === 'pdf');
+      geo = { len: trail.getTotalLength(), end: b };
+      chip.style.left = ((a[0] + b[0]) / 2 / s.width * 100) + '%';
+    }
+    function ease(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+    function fire() {
+      var sc = scenes[cur]; layout();
+      chipText.textContent = sc.sending; chip.classList.remove('done'); chip.classList.add('on');
+      var L = geo.len, t0 = null, dur = 950;
+      trail.style.strokeDasharray = (L * 0.24) + ' ' + L; trail.style.opacity = 1; tok.style.opacity = 1;
+      function step(t) {
+        if (!t0) t0 = t;
+        var p = Math.min(1, (t - t0) / dur), e = ease(p), q = trail.getPointAtLength(L * e);
+        tok.setAttribute('transform', 'translate(' + q.x + ' ' + q.y + ')');
+        var s = p < .2 ? .7 + p / .2 * .38 : (p < .8 ? 1.08 : 1.08 - (p - .8) / .2 * .5);
+        tokIn.setAttribute('transform', 'scale(' + s + ')');
+        trail.style.strokeDashoffset = (L * 0.24) - (L * 1.24) * e;
+        if (p < 1) requestAnimationFrame(step); else arrive();
+      }
+      requestAnimationFrame(step);
+    }
+    function arrive() {
+      var sc = scenes[cur], t0 = null;
+      land.setAttribute('cx', geo.end[0]); land.setAttribute('cy', geo.end[1]);
+      tok.style.transition = 'opacity .2s'; tok.style.opacity = 0; trail.style.opacity = 0;
+      setTimeout(function () { tok.style.transition = ''; }, 250);
+      function ring(t) {
+        if (!t0) t0 = t;
+        var p = Math.min(1, (t - t0) / 600);
+        land.setAttribute('r', 6 + 24 * p); land.style.opacity = .6 * (1 - p);
+        if (p < 1) requestAnimationFrame(ring);
+      }
+      requestAnimationFrame(ring);
+      setTimeout(function () { chipText.textContent = sc.done; chip.classList.add('done'); }, 350);
+      setTimeout(function () { chip.classList.remove('on'); }, 2200);
+    }
+    function vids(i) { return [macV[i], phV[i]]; }
+    function show(i) {
+      cur = i; fired = false;
+      [0, 1].forEach(function (k) { vids(k).forEach(function (v) { v.classList.toggle('on', k === i); }); });
+      cap.textContent = scenes[i].caption;
+      layout();
+      vids(i).forEach(function (v) { load(v); try { v.currentTime = 0; } catch (e) {} });
+      // preload the other scene so the swap never flashes black
+      vids(1 - i).forEach(load);
+      svg.classList.add('armed');
+      if (inView) vids(i).forEach(play);
+    }
+    function tick() {
+      var m = macV[cur];
+      if (!fired && m.currentTime >= scenes[cur].cue) { fired = true; fire(); }
+      var done = vids(cur).every(function (v) { return v.ended || (v.duration && v.currentTime >= v.duration - 0.05); });
+      if (done) show(1 - cur);
+      raf = requestAnimationFrame(tick);
+    }
+    function start() { if (inView) return; inView = true; vids(cur).forEach(play); cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); }
+    function stop() { inView = false; cancelAnimationFrame(raf); [0, 1].forEach(function (k) { vids(k).forEach(function (v) { v.pause(); }); }); }
+
+    window.addEventListener('resize', function () { layout(); });
+    if (reduced) { layout(); svg.classList.add('armed'); return; }
+    show(0);
+    if (hasIO) new IntersectionObserver(function (es) { es[0].isIntersecting && !document.hidden ? start() : stop(); }, { threshold: 0.25 }).observe(hero);
+    else start();
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) stop();
+      else { var r = hero.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight) start(); }
+    });
+  })();
+
+  // ---- Showcase: one recording at a time; the tab's bar fills as it plays, then the next
+  // tab. A click stops the auto-advance for the rest of the visit (the clip then loops).
+  var panel = document.getElementById('show-panel');
+  if (panel) (function () {
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.show-tab'));
+    var copies = panel.querySelectorAll('.sc'), stages = panel.querySelectorAll('.ss');
+    var cur = 0, picked = false, inView = false, raf = 0;
+    function videosOf(i) { return Array.prototype.slice.call(stages[i].querySelectorAll('video')); }
+    function activate(i, byUser) {
+      if (byUser) picked = true;
+      videosOf(cur).forEach(function (v) { v.pause(); });
+      tabs.forEach(function (t, k) {
+        var on = k === i; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1;
+        t.querySelector('.prog b').style.width = '0';
+      });
+      copies.forEach(function (c, k) { c.classList.toggle('on', k === i); });
+      stages.forEach(function (s, k) { s.classList.toggle('on', k === i); });
+      panel.setAttribute('aria-labelledby', tabs[i].id);
+      cur = i;
+      videosOf(i).forEach(function (v) { load(v); try { v.currentTime = 0; } catch (e) {} if (inView && !reduced) play(v); });
+    }
+    function tick() {
+      var vs = videosOf(cur), m = vs[0];
+      if (m && m.duration) tabs[cur].querySelector('.prog b').style.width = Math.min(100, m.currentTime / m.duration * 100) + '%';
+      if (m && m.duration && m.currentTime > m.duration * 0.7) videosOf((cur + 1) % tabs.length).forEach(function (v) { v.preload = 'auto'; load(v); });
+      if (m && (m.ended || (m.duration && m.currentTime >= m.duration - 0.05))) {
+        if (picked) vs.forEach(function (v) { v.currentTime = 0; play(v); });
+        else activate((cur + 1) % tabs.length);
+      }
+      raf = requestAnimationFrame(tick);
+    }
+    tabs.forEach(function (t, k) {
+      t.addEventListener('click', function () { activate(k, true); });
+      t.addEventListener('keydown', function (e) {
+        var n = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (!n) return; e.preventDefault();
+        var j = (k + n + tabs.length) % tabs.length; tabs[j].focus(); activate(j, true);
+      });
+    });
+    if (reduced) return;
+    function start() { if (inView) return; inView = true; videosOf(cur).forEach(play); raf = requestAnimationFrame(tick); }
+    function stop() { inView = false; cancelAnimationFrame(raf); videosOf(cur).forEach(function (v) { v.pause(); }); }
+    if (hasIO) new IntersectionObserver(function (es) { es[0].isIntersecting ? start() : stop(); }, { threshold: 0.35 }).observe(panel);
+    document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); });
+  })();
+})();
+
+// ===== Features page v3: counts on the group chips, and the chip of the group you're in lights up.
+(function () {
+  var jump = document.querySelector('.f-jump');
+  if (!jump) return;
+  var links = Array.prototype.slice.call(jump.querySelectorAll('a'));
+  links.forEach(function (a) {
+    var g = document.querySelector('.fclip-group' + a.getAttribute('href'));
+    if (g) a.appendChild(document.createElement('b')).textContent = g.querySelectorAll('.fclip').length;
+  });
+  if (!('IntersectionObserver' in window)) return;
+  var groups = links.map(function (a) { return document.querySelector('.fclip-group' + a.getAttribute('href')); }).filter(Boolean);
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      links.forEach(function (a) {
+        var on = a.getAttribute('href') === '#' + e.target.id;
+        a.classList.toggle('on', on);
+        if (on) a.parentNode.scrollTo({ left: a.offsetLeft - 16, behavior: 'smooth' });
+      });
+    });
+  }, { rootMargin: '-35% 0px -60% 0px' });
+  groups.forEach(function (g) { io.observe(g); });
+})();
