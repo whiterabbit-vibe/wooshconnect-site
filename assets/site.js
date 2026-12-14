@@ -832,6 +832,13 @@
     .then(function (o) {
       if (!o || !o.active) return;
       if (o.taken >= 20) document.getElementById('launch-count').textContent = o.left + ' of ' + o.limit + ' left.';
+      // The hero's "N of 100 claimed" bar: the real count, same threshold.
+      var hc = document.getElementById('h-claimed');
+      if (hc && o.taken >= 20) {
+        hc.querySelector('u').style.width = Math.min(100, Math.round(o.taken / o.limit * 100)) + '%';
+        hc.querySelector('em').textContent = o.taken + ' of ' + o.limit + ' claimed';
+        hc.hidden = false;
+      }
       launch.hidden = false;
       // $19 struck through, $9 shown: the hero line and the price box.
       var now = document.getElementById('price-now');

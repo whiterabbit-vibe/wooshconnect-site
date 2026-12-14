@@ -1689,3 +1689,18 @@ html:not(.js) .drum b:not(.on) { display: none; }
 .nav .btn:has(.nav-dl) { min-height: 42px; }
 @media (max-width: 820px) { .nav-buy { margin-left: auto; } .nav-buy + .btn { margin-left: 0; } }
 @media (max-width: 520px) { .nav-buy { display: none; } .nav-buy + .btn { margin-left: auto; } }
+
+/* ---- Hero launch offer, highlighted ---- */
+.h-offer { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .55rem .7rem; padding: .45rem .95rem .45rem .45rem; border-radius: 99px; background: #fff; border: 1px solid rgb(34 197 94 / .35); box-shadow: 0 0 0 4px rgb(34 197 94 / .08), 0 6px 20px rgb(11 18 32 / .06); color: var(--ink); text-decoration: none; font-size: .98rem; }
+.h-offer[hidden] { display: none; }
+.h-offer-tag { padding: .28rem .65rem; border-radius: 99px; background: var(--woosh); color: #fff; font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.h-offer-txt s { color: var(--muted); }
+.h-offer-txt b { font-size: 1.1em; color: #15803D; }
+.h-claimed { display: inline-flex; align-items: center; gap: .5rem; font-size: .84rem; color: var(--muted); }
+.h-claimed[hidden] { display: none; }
+.h-claimed i { position: relative; width: 74px; height: 6px; border-radius: 99px; background: rgb(11 18 32 / .09); overflow: hidden; }
+.h-claimed u { position: absolute; inset: 0 auto 0 0; border-radius: inherit; background: var(--woosh); }
+.h-claimed em { font-style: normal; font-weight: 600; color: var(--ink); }
+.h-offer:hover { border-color: rgb(34 197 94 / .6); }
+.h-fine { margin-top: -.3rem; }
+@media (max-width: 520px) { .h-offer { border-radius: 18px; padding: .6rem .8rem; } }
