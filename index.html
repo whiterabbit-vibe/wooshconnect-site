@@ -196,13 +196,13 @@
   <!-- HERO: two real recordings (phone → Mac, Mac → phone) play in sync; a token flies between the screens at the moment the file leaves (site.js "hero"). -->
   <section class="h">
     <div class="wrap h-text">
-      <a class="h-chip" href="#faq-rename"><span class="dot"></span>TwoPort is now Woosh Connect<span aria-hidden="true">→</span></a>
       <h1>Android to Mac, in a <span class="h-woosh">woosh<svg viewBox="0 0 200 24" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="h-ul" x1="0" x2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#22C55E"/></linearGradient></defs><path d="M4 16 C 60 4, 140 4, 196 12" pathLength="1"/></svg></span>.</h1>
       <p class="lede">Move photos, videos and files between your Android phone and your Mac. Over your Wi-Fi, your phone's hotspot or a cable. No cloud, no account.</p>
       <div class="stores" id="get">
         <a class="mac-btn" href="https://github.com/whiterabbit-vibe/wooshconnect-site/releases/download/mac/WooshConnect.dmg"><svg aria-hidden="true"><use href="#apple"/></svg><span><small>Free for 7 days</small>Download for Mac</span></a>
         <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.twoport.android"><img src="assets/badges/google-play.png" alt="Get it on Google Play" width="200" height="77"></a>
       </div>
+      <button type="button" class="film-link" data-film><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>Watch the 1-minute video</button>
       <p class="fine h-fine"><span class="launch-off">Free for 7 days, then $19 once</span><span class="launch-on" hidden>Free for 7 days, then <s>$19</s> $9 for the first 100 buyers</span> · macOS 14+ · Android 8+</p>
       <p class="fine android-note">Open wooshconnect.com on your Mac to get the Mac app.</p>
     </div>
@@ -479,6 +479,12 @@
     </div>
   </section>
 </main>
+
+<dialog class="film" id="film" aria-label="Woosh Connect in one minute">
+  <button type="button" class="film-x" data-film-close aria-label="Close">&times;</button>
+  <video controls playsinline preload="none" poster="assets/film/woosh-connect-1min.jpg" data-src="assets/film/woosh-connect-1min.mp4" width="1920" height="1080"></video>
+</dialog>
+
 
 <footer>
   <div class="wrap foot">

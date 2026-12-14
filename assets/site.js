@@ -1180,3 +1180,21 @@
   }, { rootMargin: '-35% 0px -60% 0px' });
   groups.forEach(function (g) { io.observe(g); });
 })();
+
+/* The 1-minute video: the hero button opens it in a dialog; it loads only when opened. */
+(function () {
+  var dlg = document.getElementById('film');
+  if (!dlg) return;
+  if (!dlg.showModal) { document.querySelectorAll('[data-film]').forEach(function (b) { b.addEventListener('click', function () { location.href = dlg.querySelector('video').dataset.src; }); }); return; }
+  var v = dlg.querySelector('video');
+  document.querySelectorAll('[data-film]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (!v.src) v.src = v.dataset.src;
+      dlg.showModal();
+      var p = v.play(); if (p && p.catch) p.catch(function () {});
+    });
+  });
+  dlg.querySelector('[data-film-close]').addEventListener('click', function () { dlg.close(); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener('close', function () { v.pause(); });
+})();
