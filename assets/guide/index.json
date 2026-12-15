@@ -2,7 +2,7 @@
  {
   "id": "browse-folders",
   "title": "Browse every folder",
-  "line": "Your phone opens in a TwoPort window on your Mac: Camera, Downloads, WhatsApp, every folder.",
+  "line": "Your phone opens in a Woosh Connect window on your Mac: Camera, Downloads, WhatsApp, every folder.",
   "voice": "Your whole phone opens in a window on your Mac. Camera, Downloads, WhatsApp, every folder.",
   "group": "Your phone on your Mac",
   "duration": 7.2,
@@ -35,7 +35,7 @@
   "line": "A gallery view you page through with the arrow keys.",
   "voice": "Flip through your photos in a gallery, with the arrow keys.",
   "group": "Your phone on your Mac",
-  "duration": 5.8,
+  "duration": 5.7,
   "mp4": "/assets/guide/flip-photos.mp4",
   "poster": "/assets/guide/flip-photos.jpg"
  },
@@ -45,7 +45,7 @@
   "line": "Tidy up the phone from your Mac's keyboard.",
   "voice": "Rename, delete, or make a new folder, right from your Mac's keyboard.",
   "group": "Your phone on your Mac",
-  "duration": 7.3,
+  "duration": 9.2,
   "mp4": "/assets/guide/tidy-up.mp4",
   "poster": "/assets/guide/tidy-up.jpg"
  },
@@ -62,37 +62,37 @@
  {
   "id": "share-to-mac",
   "title": "Share from phone to Mac",
-  "line": "In any app, tap Share, then TwoPort. It lands in your Mac's Downloads a second later.",
-  "voice": "On your phone, tap Share, then TwoPort. A moment later, it's in your Mac's Downloads.",
+  "line": "In any app, tap Share, then Woosh Connect. It lands in your Mac's Downloads a second later.",
+  "voice": "On your phone, tap Send files to Mac, or Share in any app. A moment later, it's in your Mac's Downloads.",
   "group": "Moving files",
-  "duration": 8.8,
+  "duration": 10.4,
   "mp4": "/assets/guide/share-to-mac.mp4",
   "poster": "/assets/guide/share-to-mac.jpg"
  },
  {
   "id": "send-to-phone",
   "title": "Send from Mac to phone",
-  "line": "Right-click files in Finder, or drop them on TwoPort in the menu bar.",
-  "voice": "Going the other way? Right-click files in Finder, or drop them on TwoPort in the menu bar.",
+  "line": "Right-click in Finder, choose Share ▸ Woosh Connect and pick a phone. It's there a second later.",
+  "voice": "Going the other way? Right-click files in Finder, choose Share, then Woosh Connect, and pick a phone.",
   "group": "Moving files",
-  "duration": 8.5,
+  "duration": 12.2,
   "mp4": "/assets/guide/send-to-phone.mp4",
   "poster": "/assets/guide/send-to-phone.jpg"
  },
  {
   "id": "drag-to-mac",
   "title": "Drag from phone to Mac",
-  "line": "Drag photos and files out of the TwoPort window into any folder on your Mac.",
-  "voice": "Drag photos and files out of the TwoPort window, into any folder on your Mac.",
+  "line": "Drag photos and files out of the Woosh Connect window into any folder on your Mac.",
+  "voice": "Drag photos and files out of the Woosh Connect window, into any folder on your Mac.",
   "group": "Moving files",
-  "duration": 6.2,
+  "duration": 6.5,
   "mp4": "/assets/guide/drag-to-mac.mp4",
   "poster": "/assets/guide/drag-to-mac.jpg"
  },
  {
   "id": "paste-in-finder",
   "title": "Copy on phone, paste in Finder",
-  "line": "Press ⌘C in the TwoPort window and ⌘V in any Finder folder. Nothing downloads until you paste.",
+  "line": "Press ⌘C in the Woosh Connect window and ⌘V in any Finder folder. Nothing downloads until you paste.",
   "voice": "Copy on your phone, and paste in Finder. Nothing downloads until you paste.",
   "group": "Moving files",
   "duration": 6.3,
@@ -165,7 +165,7 @@
   "line": "Turn it on once on your Mac, then copy as usual. It's already on your phone's clipboard.",
   "voice": "Turn it on once, then copy on your Mac as usual. It's already on your phone's clipboard.",
   "group": "Copy and paste",
-  "duration": 7.1,
+  "duration": 8.1,
   "mp4": "/assets/guide/clip-to-phone.mp4",
   "poster": "/assets/guide/clip-to-phone.jpg"
  },
@@ -182,7 +182,7 @@
  {
   "id": "clip-button",
   "title": "Send clipboard button",
-  "line": "A button in your phone's quick settings sends whatever you just copied.",
+  "line": "One tap in the phone app, or its quick settings tile, sends whatever you just copied.",
   "voice": "Or tap Send clipboard, right in your phone's quick settings.",
   "group": "Copy and paste",
   "duration": 5.7,
@@ -222,10 +222,10 @@
  {
   "id": "pair-once",
   "title": "Pair once",
-  "line": "Scan a code once. After that, TwoPort finds your phone by itself.",
-  "voice": "Setting up takes one scan. After that, TwoPort finds your phone by itself.",
+  "line": "Scan a code once. After that, Woosh Connect finds your phone by itself.",
+  "voice": "Setting up takes one scan. After that, Woosh Connect finds your phone by itself.",
   "group": "Always connected",
-  "duration": 6.4,
+  "duration": 6.7,
   "mp4": "/assets/guide/pair-once.mp4",
   "poster": "/assets/guide/pair-once.jpg"
  },
@@ -235,7 +235,7 @@
   "line": "Whenever your phone and Mac are on the same Wi-Fi. Nothing to tap.",
   "voice": "Whenever your phone and Mac are on the same Wi-Fi, they connect again. Nothing to tap.",
   "group": "Always connected",
-  "duration": 6.8,
+  "duration": 7.4,
   "mp4": "/assets/guide/reconnects.mp4",
   "poster": "/assets/guide/reconnects.jpg"
  },
@@ -262,17 +262,17 @@
  {
   "id": "battery",
   "title": "Phone battery on your Mac",
-  "line": "Your phone's battery level shows in the TwoPort menu on your Mac.",
-  "voice": "Your phone's battery is right there, in the TwoPort menu on your Mac.",
+  "line": "Your phone's battery level shows in the Woosh Connect menu on your Mac.",
+  "voice": "Your phone's battery is right there, in the Woosh Connect menu on your Mac.",
   "group": "More than files",
-  "duration": 5.4,
+  "duration": 5.7,
   "mp4": "/assets/guide/battery.mp4",
   "poster": "/assets/guide/battery.jpg"
  },
  {
   "id": "ring-phone",
   "title": "Ring your phone",
-  "line": "Can't find it? Ring Phone in the TwoPort menu makes it ring for 30 seconds, even on silent.",
+  "line": "Can't find it? Ring Phone in the Woosh Connect menu makes it ring for 30 seconds, even on silent.",
   "voice": "Can't find your phone? Click Ring Phone, and it rings for thirty seconds, even on silent.",
   "group": "More than files",
   "duration": 6.8,
@@ -282,10 +282,10 @@
  {
   "id": "link-to-phone",
   "title": "Open a link on your phone",
-  "line": "Copy a web link on your Mac, then choose Open Link on Phone in the TwoPort menu.",
-  "voice": "Copy a web link on your Mac, and TwoPort offers to open it on your phone.",
+  "line": "Copy a web link on your Mac, then choose Open Link on Phone in the Woosh Connect menu.",
+  "voice": "Copy a web link on your Mac, and Woosh Connect offers to open it on your phone.",
   "group": "More than files",
-  "duration": 5.8,
+  "duration": 6,
   "mp4": "/assets/guide/link-to-phone.mp4",
   "poster": "/assets/guide/link-to-phone.jpg"
  },
@@ -305,7 +305,7 @@
   "line": "A friend scans a code with their phone's camera and sends you photos from the web browser.",
   "voice": "Friends don't need the app. They scan a code with their camera, and send you photos from the browser.",
   "group": "Friends and other phones",
-  "duration": 7,
+  "duration": 7.8,
   "mp4": "/assets/guide/quick-send.mp4",
   "poster": "/assets/guide/quick-send.jpg"
  },
@@ -315,7 +315,7 @@
   "line": "If the Wi-Fi drops mid-way, a big batch carries on from where it stopped.",
   "voice": "And if the Wi-Fi drops halfway, a big batch picks up right where it stopped.",
   "group": "Friends and other phones",
-  "duration": 5.9,
+  "duration": 10.4,
   "mp4": "/assets/guide/picks-up.mp4",
   "poster": "/assets/guide/picks-up.jpg"
  }

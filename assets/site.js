@@ -323,7 +323,7 @@
       copy: { dir: 'toPhone', delay: 2.0, icon: '#text' },
       tomac: { dir: 'toMac', delay: 3.6, icon: '#img' },
       tophone: { dir: 'toPhone', delay: 3.4, icon: '#pdf' },
-      usb: { dir: 'toMac', delay: 4.2, icon: '#img' },
+      usb: { dir: 'toPhone', delay: 4.3, icon: '#img' },
       backup: { dir: 'toMac', delay: 3.6, icon: '#img' }
     };
     // Which way the dots on the link flow: phone → Mac unless the Mac sends.
