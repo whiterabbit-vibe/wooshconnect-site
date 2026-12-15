@@ -1205,3 +1205,49 @@
   dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
   dlg.addEventListener('close', function () { v.pause(); });
 })();
+
+/* Features page: a clip opens big when its card is clicked (or Enter/Space), with ← → for the
+   next one and its title and text underneath. The dialog is made here, so pages need no markup. */
+(function () {
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.fclip'));
+  if (!cards.length || !window.HTMLDialogElement) return;
+  var dlg = document.createElement('dialog');
+  dlg.className = 'clipbox';
+  dlg.setAttribute('aria-label', 'Feature video');
+  dlg.innerHTML = '<button type="button" class="clipbox-x" aria-label="Close">&times;</button>' +
+    '<video controls muted playsinline loop autoplay></video>' +
+    '<div class="clipbox-cap"><button type="button" class="clipbox-nav" data-step="-1" aria-label="Previous feature">&larr;</button>' +
+    '<div><b></b><span></span></div>' +
+    '<button type="button" class="clipbox-nav" data-step="1" aria-label="Next feature">&rarr;</button></div>';
+  document.body.appendChild(dlg);
+  var v = dlg.querySelector('video'), at = 0;
+  function show(i) {
+    at = (i + cards.length) % cards.length;
+    var c = cards[at], src = c.querySelector('video');
+    v.poster = src ? (src.getAttribute('poster') || '') : '';
+    v.src = src ? (src.dataset.src || src.currentSrc || src.src) : '';
+    var b = c.querySelector('figcaption b'), t = c.querySelector('figcaption span:not(.fnum)');
+    dlg.querySelector('.clipbox-cap b').textContent = b ? b.textContent : '';
+    dlg.querySelector('.clipbox-cap span').textContent = t ? t.textContent : '';
+    var p = v.play(); if (p && p.catch) p.catch(function () {});
+  }
+  cards.forEach(function (c, i) {
+    var name = c.querySelector('figcaption b');
+    c.tabIndex = 0;
+    c.setAttribute('role', 'button');
+    c.setAttribute('aria-label', 'Watch larger: ' + (name ? name.textContent : 'feature'));
+    var m = c.querySelector('.fclip-media');
+    if (m) m.insertAdjacentHTML('beforeend', '<span class="fclip-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>');
+    function open(e) { if (e.target.closest('a')) return; show(i); dlg.showModal(); }
+    c.addEventListener('click', open);
+    c.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(e); } });
+  });
+  dlg.querySelector('.clipbox-x').addEventListener('click', function () { dlg.close(); });
+  dlg.querySelectorAll('.clipbox-nav').forEach(function (b) { b.addEventListener('click', function () { show(at + Number(b.dataset.step)); }); });
+  dlg.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); show(at + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); show(at - 1); }
+  });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener('close', function () { v.pause(); v.removeAttribute('src'); v.load(); cards[at].focus({ preventScroll: true }); });
+})();

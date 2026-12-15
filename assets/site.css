@@ -1704,3 +1704,27 @@ html:not(.js) .drum b:not(.on) { display: none; }
 .h-offer:hover { border-color: rgb(34 197 94 / .6); }
 .h-fine { margin-top: -.3rem; }
 @media (max-width: 520px) { .h-offer { border-radius: 18px; padding: .6rem .8rem; } }
+
+/* Features page: click a card to watch its clip big (site.js "clipbox"). */
+.fclip[role="button"] { cursor: zoom-in; }
+.fclip[role="button"]:focus-visible { outline: 2px solid #2563EB; outline-offset: 3px; }
+.fclip-zoom { position: absolute; right: 20px; bottom: 20px; z-index: 2; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: rgb(11 18 32 / .72); color: #fff; box-shadow: 0 4px 12px rgb(0 0 0 / .25); transition: transform .2s var(--ease-out, ease), background .2s; }
+.fclip-zoom svg { width: 16px; height: 16px; }
+@media (hover: hover) { .fclip:hover .fclip-zoom { transform: scale(1.12); background: #2563EB; } }
+.clipbox { width: min(1280px, 94vw); max-width: none; max-height: 96vh; padding: 0; border: 0; border-radius: 16px; background: #0B1220; color: #fff; overflow: visible; box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+.clipbox::backdrop { background: rgb(6 10 20 / .8); backdrop-filter: blur(4px); }
+.clipbox video { display: block; width: 100%; height: auto; max-height: calc(96vh - 110px); object-fit: contain; border-radius: 16px 16px 0 0; background: #000; }
+.clipbox-cap { display: flex; align-items: center; gap: 1rem; padding: .9rem 1rem 1rem; }
+.clipbox-cap > div { flex: 1; display: grid; gap: .2rem; text-align: center; }
+.clipbox-cap b { font-size: 1.05rem; font-weight: 600; }
+.clipbox-cap span { color: rgb(255 255 255 / .72); font-size: .92rem; line-height: 1.45; }
+.clipbox-nav { flex: none; width: 40px; height: 40px; border: 0; border-radius: 50%; background: rgb(255 255 255 / .12); color: #fff; font-size: 1.2rem; cursor: pointer; }
+.clipbox-nav:hover { background: rgb(255 255 255 / .24); }
+.clipbox-x { position: absolute; top: 10px; right: 10px; z-index: 2; width: 36px; height: 36px; border: 0; border-radius: 50%; background: rgb(0 0 0 / .55); color: #fff; font-size: 1.5rem; line-height: 1; cursor: pointer; }
+.clipbox-x:hover { background: rgb(0 0 0 / .8); }
+@media (max-width: 560px) { .clipbox { width: 100vw; border-radius: 0; } .clipbox video { border-radius: 0; } }
+
+/* Footer: how to reach us, on every page. */
+.foot-contact { padding-bottom: 1.2rem; color: var(--ink); font-size: .95rem; }
+.foot-contact a { color: #2563EB; font-weight: 600; text-decoration: none; }
+.foot-contact a:hover { text-decoration: underline; }
