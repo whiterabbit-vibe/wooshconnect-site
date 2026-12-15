@@ -1022,9 +1022,9 @@
       { cue: 3.0, from: 'phone', fromAt: [0.42, 0.62], toAt: [0.50, 0.24], token: 'photo',
         sending: 'Sending to MacBook Pro', done: '✓ lighthouse-at-dusk.jpg arrived',
         caption: 'Real recording · a photo shared from a Galaxy Z Fold7 lands on the Mac' },
-      { cue: 3.9, from: 'mac', fromAt: [0.86, 0.44], toAt: [0.50, 0.32], token: 'pdf',
-        sending: 'Boarding pass.pdf → Galaxy Z Fold7', done: '✓ Boarding pass.pdf sent',
-        caption: 'Real recording · a PDF sent from the Mac arrives on the phone' }
+      { cue: 12.3, from: 'mac', fromAt: [0.42, 0.31], toAt: [0.50, 0.32], token: 'photo',
+        sending: '4 photos → Galaxy Z Fold7', done: '✓ 4 photos sent',
+        caption: 'Real recording · photos shared from Finder land on a Galaxy Z Fold7' }
     ];
     var macV = hero.querySelectorAll('.h-mac video'), phV = hero.querySelectorAll('.h-phone video');
     var macScr = hero.querySelector('[data-screen="mac"]'), phScr = hero.querySelector('.h-phone .droid-media');
