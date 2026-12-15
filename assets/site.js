@@ -1019,9 +1019,9 @@
   var hero = document.getElementById('hero');
   if (hero) (function () {
     var scenes = [
-      { cue: 3.0, from: 'phone', fromAt: [0.42, 0.62], toAt: [0.50, 0.24], token: 'photo',
-        sending: 'Sending to MacBook Pro', done: '✓ lighthouse-at-dusk.jpg arrived',
-        caption: 'Real recording · a photo shared from a Galaxy Z Fold7 lands on the Mac' },
+      { cue: 5.0, from: 'phone', fromAt: [0.30, 0.42], toAt: [0.50, 0.24], token: 'photo',
+        sending: 'Sending to MacBook Pro', done: '✓ beach-walk.jpg arrived',
+        caption: 'Real recording · a photo sent from a Galaxy Z Fold7 lands on the Mac' },
       { cue: 12.3, from: 'mac', fromAt: [0.42, 0.31], toAt: [0.50, 0.32], token: 'photo',
         sending: '4 photos → Galaxy Z Fold7', done: '✓ 4 photos sent',
         caption: 'Real recording · photos shared from Finder land on a Galaxy Z Fold7' }
