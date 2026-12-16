@@ -17,6 +17,7 @@
 - [Android File Transfer for Mac is gone: what to use now](https://wooshconnect.com/android-file-transfer-mac.html): every way that still works, free ones first
 - [Android File Transfer not working on Mac: the fixes](https://wooshconnect.com/android-file-transfer-not-working-mac.html): the fixes in order, and what to use when it still won't connect
 - [How to transfer photos from a Samsung phone to a Mac](https://wooshconnect.com/samsung-photos-to-mac.html): every way, free ones first (Image Capture, OpenMTP, Google Photos), with a comparison table
+- [How to transfer files from Android to Mac without a cable](https://wooshconnect.com/android-to-mac-without-cable.html): every wireless way, free ones first (Quick Share to AirDrop, LocalSend, cloud drives, email), with a comparison table
 - [Press kit](https://wooshconnect.com/press.html): facts, feature list, app icon and recordings
 - [Privacy policy](https://wooshconnect.com/privacy.html)
 - [Refund policy](https://wooshconnect.com/refund.html): 14-day money-back guarantee
