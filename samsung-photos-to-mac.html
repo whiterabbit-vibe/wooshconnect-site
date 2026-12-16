@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="only light">
+<title>How to transfer photos from Samsung to Mac (2026): 5 ways</title>
+<meta name="description" content="How to get photos from a Samsung Galaxy onto a Mac: free ways first (Image Capture, OpenMTP, Google Photos), their limits, and an easier way over Wi-Fi.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="canonical" href="https://wooshconnect.com/samsung-photos-to-mac.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://wooshconnect.com/samsung-photos-to-mac.html">
+<meta property="og:title" content="How to transfer photos from a Samsung phone to a Mac">
+<meta property="og:description" content="Every way to get photos from a Galaxy onto a Mac, free ones first, and what each one is good for.">
+<meta property="og:image" content="https://wooshconnect.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Woosh Connect window on a Mac showing a Galaxy phone's camera photos, next to the phone.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<!-- Answer page 3 (store/marketing-plan.md §2). Same layout and Woosh Connect box
+     as android-file-transfer-mac.html; facts dated, re-check when editing
+     (and the JSON-LD dateModified + sitemap lastmod). -->
+<style>
+  .answer h3 { font-size: 1.05rem; letter-spacing: -.01em; margin-top: 1.8em; }
+  .answer ol { padding-left: 1.3em; }
+  .answer ol li, .answer ul li { color: var(--muted); }
+  .answer .limits { font-size: .95rem; }
+  .answer .compare-scroll { margin-top: 1.2rem; }
+  .answer table { min-width: 0; }
+  .answer figure { margin: 1.6rem 0 0; }
+  .answer video { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); }
+  .answer figcaption { margin-top: .6rem; }
+  .answer .cta-row { justify-content: flex-start; margin-top: 1.4rem; }
+  .answer .ours { margin-top: 2.6em; padding: 1.4rem 1.5rem 1.6rem; border-radius: 20px; border: 1px solid var(--line); background: var(--surface); }
+  .answer .ours h2 { margin-top: 0; }
+  .answer .ours h3 { margin-top: 1.6em; }
+  .answer li b { color: var(--ink); }
+  .answer .feats { margin-top: .4rem; }
+  .answer .table-note { margin-top: .8rem; }
+  .answer .qa { margin-top: 2.6em; }
+  .answer .qa h3 { margin-top: 1.6em; }
+  @media (min-width: 641px) { .answer tbody th[scope=row] { width: 26%; } }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://wooshconnect.com/samsung-photos-to-mac.html#article",
+   "headline": "How to transfer photos from a Samsung phone to a Mac",
+   "description": "How to get photos from a Samsung Galaxy onto a Mac: free ways first (Image Capture, OpenMTP, Google Photos), their limits, and an easier way over Wi-Fi.",
+   "datePublished": "2026-12-16",
+   "dateModified": "2026-12-16",
+   "image": "https://wooshconnect.com/assets/og.png",
+   "mainEntityOfPage": "https://wooshconnect.com/samsung-photos-to-mac.html",
+   "author": {"@type": "Organization", "@id": "https://wooshconnect.com/#org", "name": "Woosh Connect", "url": "https://wooshconnect.com/"},
+   "publisher": {"@type": "Organization", "@id": "https://wooshconnect.com/#org", "name": "Woosh Connect", "logo": {"@type": "ImageObject", "url": "https://wooshconnect.com/assets/app-icon.png"}}
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Woosh Connect", "item": "https://wooshconnect.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Samsung photos to a Mac", "item": "https://wooshconnect.com/samsung-photos-to-mac.html"}
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://wooshconnect.com/samsung-photos-to-mac.html#questions",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why don't my Samsung photos show up on my Mac?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Usually because the phone is only charging. Unlock the phone, pull down the notifications, tap the USB notification and choose Transferring images (or Transferring files). If the phone asks whether to allow access to phone data, tap Allow. Use a cable that carries data, plugged straight into the Mac, and quit Samsung Smart Switch or any other app that may already be using the phone."}
+    },
+    {
+     "@type": "Question",
+     "name": "Can I AirDrop photos from a Samsung phone to a Mac?",
+     "acceptedAnswer": {"@type": "Answer", "text": "On some newer Android phones, Quick Share can now send to a Mac with AirDrop; Google keeps the list of supported phones, so check whether yours is on it. On other phones there's no AirDrop. Use a cable with Image Capture, a cloud service, or an app that works over Wi-Fi."}
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need a cable?",
+     "acceptedAnswer": {"@type": "Answer", "text": "No. Google Photos and other cloud services work over the internet, and Woosh Connect works over your own Wi-Fi or the phone's hotspot. A cable is the free way with nothing to install on the phone, and it's faster for big batches of videos."}
+    },
+    {
+     "@type": "Question",
+     "name": "My Galaxy photos are HEIC files. Can a Mac open them?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Yes. HEIC (High efficiency pictures in the Samsung Camera settings) is the format iPhones use, so Preview and Photos open it on any recent Mac. If you'd rather have JPEGs, turn High efficiency pictures off in the Camera settings; new photos are then saved as JPEG."}
+    },
+    {
+     "@type": "Question",
+     "name": "Will the photos keep the date they were taken?",
+     "acceptedAnswer": {"@type": "Answer", "text": "If you copy the original file, yes: the date taken is stored inside the photo, and Photos on the Mac sorts by it. Messaging apps that compress photos can drop it. Woosh Connect also keeps each file's date in Finder, so Finder sorts by the day the photo was taken, not the day it was copied."}
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="./"><img src="assets/app-icon.png" alt="" width="28" height="28">Woosh Connect</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="features.html">Features</a>
+      <a href="./#how">How it works</a>
+      <a href="./#pricing">Pricing</a>
+      <a href="./#faq">FAQ</a>
+    </nav>
+    <a class="nav-buy" href="./buy">Buy now</a>
+    <a class="btn btn-primary" href="./#download"><span class="nav-dl">Download<small>7-day free trial</small></span></a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="page-hero">
+    <div class="wrap">
+      <a class="back" href="./">← Woosh Connect home</a>
+      <span class="kicker">Guide</span>
+      <h1>How to transfer photos from a Samsung phone to a Mac.</h1>
+      <p class="lede">A Mac doesn't open a Galaxy phone the way it opens an iPhone, and Samsung doesn't make a Mac app for everyday photo copying. These are the ways that work, free ones first.</p>
+      <p class="fine">Updated <time datetime="2026-12-16">16 December 2026</time>. We make Woosh Connect, one of the options below, so we've said where each of the others is the better pick.</p>
+    </div>
+  </section>
+
+  <article class="wrap legal answer">
+    <h2>The short answer</h2>
+    <p>For a one-off copy, plug the phone into the Mac, set the phone's USB notification to <b>Transferring images</b>, and import with <b>Image Capture</b>, which is already on your Mac. It's free and copies the original files. If you copy photos every week, a Wi-Fi app saves you the cable routine.</p>
+
+    <div class="compare-scroll">
+      <table>
+        <thead><tr><th scope="col">Way</th><th scope="col">Cable?</th><th scope="col">Keeps date taken</th><th scope="col">Full quality</th><th scope="col">Cost</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><a href="#image-capture">Image Capture</a> (on every Mac)</th><td>Yes</td><td>Yes</td><td>Yes</td><td>Free</td></tr>
+          <tr><th scope="row"><a href="#openmtp">OpenMTP</a></th><td>Yes</td><td>Yes</td><td>Yes</td><td>Free, open source</td></tr>
+          <tr><th scope="row"><a href="#cloud">Google Photos or OneDrive</a></th><td>No, needs internet</td><td>Yes</td><td>Depends on the storage setting</td><td>Free up to your storage, then paid</td></tr>
+          <tr><th scope="row"><a href="#messaging">Email or a messaging app</a></th><td>No, needs internet</td><td>Often not</td><td>Often compressed</td><td>Free</td></tr>
+          <tr><th scope="row"><a href="#woosh">Woosh Connect</a></th><td>No (optional, faster)</td><td>Yes, in Finder too</td><td>Yes</td><td>Free for 7 days, then $19 once</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine table-note">"Keeps date taken": a photo carries the date it was taken inside the file, so any way that copies the original file keeps it.</p>
+
+    <h2>Free ways</h2>
+
+    <h3 id="image-capture">1. Image Capture, with a USB cable</h3>
+    <p>Image Capture comes with every Mac. It's the simplest free way to copy the camera roll, and it needs nothing on the phone.</p>
+    <ol>
+      <li>Plug the phone into the Mac with a cable that carries data, and unlock the phone.</li>
+      <li>Pull down the notifications, tap the USB notification, and choose <b>Transferring images</b>. If the phone asks whether to allow access to phone data, tap <b>Allow</b>.</li>
+      <li>On the Mac, open <b>Image Capture</b> from Applications and pick your phone on the left.</li>
+      <li>Choose a folder in <b>Import To</b>, then click <b>Import All</b>, or select the photos you want and click <b>Import</b>.</li>
+    </ol>
+    <p>The <b>Photos</b> app can import the same way: with the phone plugged in and unlocked, it appears under Devices in the sidebar.</p>
+    <p class="limits">Limits: photos and videos only, from the camera and picture folders. Nothing goes back to the phone, and you plug in, unlock and pick the USB mode each time.</p>
+
+    <h3 id="openmtp">2. OpenMTP, with a USB cable</h3>
+    <p>Google no longer offers Android File Transfer for the Mac (<a href="android-file-transfer-mac.html">what happened, and what replaced it</a>). OpenMTP is the free, open-source replacement: your Mac on one side, the phone on the other, and you drag between them. It sees every folder, so it also gets screenshots, WhatsApp images and downloads.</p>
+    <ol>
+      <li>Download it from <a href="https://openmtp.ganeshrvel.com" rel="noopener">openmtp.ganeshrvel.com</a>.</li>
+      <li>Plug in the phone, unlock it, and set the USB notification to <b>Transferring files</b>.</li>
+      <li>Open OpenMTP, then open <b>DCIM › Camera</b> on the phone side and drag the photos across.</li>
+    </ol>
+    <p class="limits">Limits: cable only. If it can't see the phone, quit Samsung Smart Switch and Image Capture first: only one app can use the phone over USB at a time. More fixes are in <a href="android-file-transfer-not-working-mac.html">our page on USB connection problems</a>.</p>
+
+    <h3 id="cloud">3. Google Photos or OneDrive, through the cloud</h3>
+    <p>Turn on backup in Google Photos on the phone, then open <a href="https://photos.google.com" rel="noopener">photos.google.com</a> on the Mac and download what you want. Many Galaxy phones can also sync the Gallery to Microsoft OneDrive (Gallery settings, <b>Sync with OneDrive</b>), which you can then open on the Mac.</p>
+    <p class="limits">Limits: it needs an internet connection on both sides, and everything is uploaded to someone else's servers first, which takes a while for videos. Backed-up photos count against your storage (Google gives 15 GB free, shared with Gmail and Drive; Microsoft gives 5 GB). Google Photos' <b>Storage saver</b> setting keeps photos slightly compressed to save space; choose <b>Original quality</b> if you want the full file.</p>
+
+    <h3 id="messaging">4. Email or a messaging app</h3>
+    <p>Fine for one or two photos: send them to yourself and save them on the Mac.</p>
+    <p class="limits">Limits: email attachments have a size limit (25 MB in Gmail), and most messaging apps shrink photos and videos unless you send them as files or documents. Some also drop the date taken and other details.</p>
+
+    <h3 id="samsung">What about Samsung's own apps?</h3>
+    <p><b>Smart Switch</b> for Mac is made for backing up a Galaxy and moving everything to a new phone. It's not a way to pick some photos and drag them into a folder, and while it's open it can keep other apps from seeing the phone over USB.</p>
+    <p><b>Quick Share</b> works between Galaxy devices and Windows PCs; there's no Quick Share app for the Mac. On some newer Android phones, Quick Share can now send to a Mac with <b>AirDrop</b> (on the Mac, let AirDrop receive from Everyone). Google keeps the list of supported phones. It's handy for a few photos at a time, sent from the phone.</p>
+
+    <h2 id="enough">When the free ways are enough, and when they aren't</h2>
+    <p>If you copy photos off your Galaxy a few times a year, Image Capture is all you need. If you do it every week, the routine gets old: find the cable, plug in, unlock, switch the USB mode, open the app, remember which photos you already copied. And Image Capture puts everything into one folder, so a year of photos ends up in one long list.</p>
+
+    <section class="ours" id="woosh" aria-labelledby="woosh-h">
+      <h2 id="woosh-h">Woosh Connect, the one we make</h2>
+      <p>Woosh Connect is a Mac app and a free Android app. Pair them once by scanning a code the Mac shows. After that, your phone and Mac find each other whenever they're on the same Wi-Fi (or the phone's hotspot), with nothing to plug in. Files go straight between the two, encrypted: no cloud and no account.</p>
+
+      <h3>Drag photos out of the phone</h3>
+      <p>Your Galaxy opens in a window on your Mac: Camera, Screenshots, Pictures, WhatsApp, every folder. Select photos and drag them into any folder or onto the desktop. The files are the originals, not compressed copies.</p>
+      <figure>
+        <video class="lazy" muted playsinline loop preload="none" data-src="assets/clips/f/drag-to-mac.mp4" poster="assets/clips/f/drag-to-mac.jpg" width="960" height="600"></video>
+        <figcaption class="fine">Real recording: dragging photos from a folder on a Galaxy into a folder on the Mac.</figcaption>
+      </figure>
+
+      <h3>Back Up Now: only the new photos</h3>
+      <p>Click <b>Back Up Now</b> and it copies what's new on the phone since last time. Nothing is copied twice. Photos and videos go into one folder per month, and each file keeps the date it was taken, so Finder sorts them by that day, not by the day you copied them. You choose the kinds of files (photos, videos, documents and more) and the folders.</p>
+      <figure>
+        <video class="lazy" muted playsinline loop preload="none" data-src="assets/clips/f/backup-new.mp4" poster="assets/clips/f/backup-new.jpg" width="960" height="600"></video>
+        <figcaption class="fine">Real recording: Back Up Now brings only what's new.</figcaption>
+      </figure>
+      <figure>
+        <video class="lazy" muted playsinline loop preload="none" data-src="assets/clips/f/by-month.mp4" poster="assets/clips/f/by-month.jpg" width="1920" height="1200"></video>
+        <figcaption class="fine">Real recording: the backup on the Mac, one folder per month, each photo dated the day it was taken.</figcaption>
+      </figure>
+
+      <h3>Share from the Gallery</h3>
+      <p>In the Samsung Gallery (or any app), select photos, tap <b>Share</b>, then <b>Woosh Connect</b>. They land in your Mac's Downloads folder a moment later.</p>
+      <figure>
+        <video class="lazy" muted playsinline loop preload="none" data-src="assets/clips/f/share-to-mac.mp4" poster="assets/clips/f/share-to-mac.jpg" width="960" height="600"></video>
+        <figcaption class="fine">Real recording: a photo shared from the Galaxy's Gallery lands on the Mac.</figcaption>
+      </figure>
+
+      <h3>A cable for big batches</h3>
+      <p>Plug in a USB cable for a phone full of videos and it's much faster. Unplug any time and it carries on over Wi-Fi.</p>
+
+      <p><a href="features.html">Every feature, with a recording of each →</a></p>
+      <p>Mac with macOS 14 or later, Android 8 or later. Every feature is free for 7 days, then $19 once for up to 3 of your Macs. No subscription.</p>
+      <ul>
+        <li>Free updates for all of Woosh Connect 1, and help by email for as long as you use it.</li>
+        <li>Can't afford it? <a href="./#pricing">Ask for a free licence</a>. You don't have to explain.</li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/whiterabbit-vibe/wooshconnect-site/releases/download/mac/WooshConnect.dmg">Download for Mac</a>
+        <a class="btn btn-android" href="https://play.google.com/store/apps/details?id=app.twoport.android">Get it on Google Play</a>
+      </div>
+    </section>
+
+    <section class="qa" id="questions" aria-labelledby="faq-h">
+      <h2 id="faq-h">Questions</h2>
+
+      <h3>Why don't my Samsung photos show up on my Mac?</h3>
+      <p>Usually because the phone is only charging. Unlock the phone, pull down the notifications, tap the USB notification and choose <b>Transferring images</b> (or <b>Transferring files</b>). If the phone asks whether to allow access to phone data, tap <b>Allow</b>. Use a cable that carries data, plugged straight into the Mac, and quit Samsung Smart Switch or any other app that may already be using the phone.</p>
+
+      <h3>Can I AirDrop photos from a Samsung phone to a Mac?</h3>
+      <p>On some newer Android phones, Quick Share can now send to a Mac with AirDrop; Google keeps the list of supported phones, so check whether yours is on it. On other phones there's no AirDrop. Use a cable with Image Capture, a cloud service, or an app that works over Wi-Fi.</p>
+
+      <h3>Do I need a cable?</h3>
+      <p>No. Google Photos and other cloud services work over the internet, and Woosh Connect works over your own Wi-Fi or the phone's hotspot. A cable is the free way with nothing to install on the phone, and it's faster for big batches of videos.</p>
+
+      <h3>My Galaxy photos are HEIC files. Can a Mac open them?</h3>
+      <p>Yes. HEIC (<b>High efficiency pictures</b> in the Samsung Camera settings) is the format iPhones use, so Preview and Photos open it on any recent Mac. If you'd rather have JPEGs, turn High efficiency pictures off in the Camera settings; new photos are then saved as JPEG.</p>
+
+      <h3>Will the photos keep the date they were taken?</h3>
+      <p>If you copy the original file, yes: the date taken is stored inside the photo, and Photos on the Mac sorts by it. Messaging apps that compress photos can drop it. Woosh Connect also keeps each file's date in Finder, so Finder sorts by the day the photo was taken, not the day it was copied.</p>
+    </section>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap foot-contact">For any concerns or questions, email us at <a href="mailto:contact@wooshconnect.com">contact@wooshconnect.com</a>.</div>
+  <div class="wrap foot">
+    <a class="brand" href="./"><img src="assets/app-icon.png" alt="" width="24" height="24" style="width:24px;height:24px">Woosh Connect</a>
+    <nav aria-label="Footer"><a href="features.html">Features</a><a href="./#pricing">Pricing</a><a href="compare.html">Compare apps</a><a href="android-file-transfer-mac.html">Android File Transfer for Mac</a><a href="requests.html">Feature requests</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a><a href="press.html">Press</a></nav>
+    <span>© 2026 Woosh Connect</span>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
