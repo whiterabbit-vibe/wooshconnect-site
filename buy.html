@@ -19,11 +19,14 @@
   // Live "Woosh Connect for Mac". Empty = no redirect, and the page shows.
   var PRODUCT = "pdt_0NpNVgDzJ6oGmlAXGcAbG";
   var TEST_PRODUCT = "pdt_0NpNV3YjWl3tXCnGPa3Ub";
-  // The launch offer ($9 for the first 100 buyers, LAUNCH9 applied for them) lives in the
+  // The New Year offer ($9 for the first 100 buyers, LAUNCH9 applied for them) lives in the
   // Supabase function supabase/functions/launch-offer; it falls back to the $19 checkout
   // by itself. Empty = skip it. ?founder (the founders' email) skips it, so the founders'
   // own code can be typed at the plain checkout.
   var LAUNCH = "https://pgltzghipfepvdniibpl.supabase.co/functions/v1/launch-offer";
+  // The offer is over once 31 January 2027 has ended everywhere (same as in site.js): then
+  // buyers go straight to the $19 checkout.
+  var OFFER_ENDS = Date.UTC(2027, 1, 1, 12);
   (function () {
     var q = new URLSearchParams(location.search);
     var test = q.has('test');
@@ -34,7 +37,7 @@
     try { if (!ref) ref = sessionStorage.getItem('twoport.ref') || ''; } catch (e) {}
     ref = ref.toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 32);
     q.delete('ref');
-    if (!test && LAUNCH && PRODUCT && !q.has('founder')) { location.replace(LAUNCH + (ref ? '?ref=' + ref : '')); return; }
+    if (!test && LAUNCH && Date.now() < OFFER_ENDS && PRODUCT && !q.has('founder')) { location.replace(LAUNCH + (ref ? '?ref=' + ref : '')); return; }
     if (ref) q.set('metadata_ref', ref);
     q.delete('test');
     q.delete('founder');

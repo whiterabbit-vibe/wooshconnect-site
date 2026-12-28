@@ -824,10 +824,12 @@
   } catch (e) {}
   var source = ref ? 'website:' + ref : 'website';
 
-  // The launch offer in the price box: shown while supabase/functions/launch-offer says
+  // The New Year offer in the price box: shown until OFFER_ENDS (the same moment as in
+  // buy.html: 31 January 2027 is over everywhere) while supabase/functions/launch-offer says
   // LAUNCH9 has uses left. The count shows only once enough are taken to look alive.
+  var OFFER_ENDS = Date.UTC(2027, 1, 1, 12);
   var launch = document.getElementById('launch-offer');
-  if (launch && window.fetch) fetch('https://pgltzghipfepvdniibpl.supabase.co/functions/v1/launch-offer?status')
+  if (launch && window.fetch && Date.now() < OFFER_ENDS) fetch('https://pgltzghipfepvdniibpl.supabase.co/functions/v1/launch-offer?status')
     .then(function (r) { return r.json(); })
     .then(function (o) {
       if (!o || !o.active) return;

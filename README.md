@@ -14,7 +14,7 @@ Live at **https://wooshconnect.com**, served by GitHub Pages from the public rep
 
 ## Before it goes live
 
-- **Download and checkout.** Live since 2026-12-09: the Mac download and Google Play buttons, and the $19 checkout in `buy.html` (`PRODUCT`; the first 100 buyers get $9 through the Supabase `launch-offer` function). The Mac app's Buy button opens wooshconnect.com/buy, and Dodo returns buyers to `thanks.html` with their key.
+- **Download and checkout.** Live since 2026-12-09: the Mac download and Google Play buttons, and the $19 checkout in `buy.html` (`PRODUCT`; the New Year offer, $9 for the first 100 buyers until 31 January 2027, runs through the Supabase `launch-offer` function; the end date is `OFFER_ENDS` in `buy.html` and `assets/site.js`). The Mac app's Buy button opens wooshconnect.com/buy, and Dodo returns buyers to `thanks.html` with their key.
 - **Google Play.** `android.html` (wooshconnect.com/android) says "on its way" until `LIVE = true`; the Mac app's first-run pairing and `pair.html` link there. Switch it on the day the Play listing is public.
 - **Social preview.** The home page has a 1200×630 card (`assets/og.png`); the other pages use the app icon.
 
