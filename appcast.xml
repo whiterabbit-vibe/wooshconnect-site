@@ -3,6 +3,19 @@
     <channel>
         <title>TwoPort</title>
         <item>
+            <title>1.0.24</title>
+            <pubDate>Thu, 31 Dec 2026 15:52:31 +0530</pubDate>
+            <link>https://wooshconnect.com</link>
+            <sparkle:version>43</sparkle:version>
+            <sparkle:shortVersionString>1.0.24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Ready for your phone's hotspot</h3>
+<p>With your Mac on your phone's own hotspot, Woosh Connect can now find the phone by itself. It also needs the next version of the phone app, coming to Google Play soon.</p>
+<p>The menu and the Share window say "On hotspot" when that's how you're connected.</p>
+]]></description>
+            <enclosure url="https://github.com/whiterabbit-vibe/wooshconnect-site/releases/download/mac/WooshConnect-1.0.24.dmg" length="5533747" type="application/octet-stream" sparkle:edSignature="jRKuJcUb1E6OHnM2u4rXlZWOVlwnwudWJEa5OVll85uciL9i0I+mFc1LxzvHHBFINdTtGwJXpxY0IytrhwfABQ=="/>
+        </item>
+        <item>
             <title>1.0.23</title>
             <pubDate>Sun, 20 Dec 2026 18:23:22 +0530</pubDate>
             <link>https://wooshconnect.com</link>
@@ -26,18 +39,6 @@
 <p>The pairing code now opens wooshconnect.com when scanned with a phone's own camera.</p>
 ]]></description>
             <enclosure url="https://github.com/whiterabbit-vibe/wooshconnect-site/releases/download/mac/WooshConnect-1.0.22.dmg" length="5536739" type="application/octet-stream" sparkle:edSignature="Os6Lk5+7oah10WdE8l/V1odT4w1Ebvkp7yQnad8zowcHlncel/aS5SKoUiaJ8nOI0FXD/oYdSOYaA6TXoJG6DQ=="/>
-        </item>
-        <item>
-            <title>1.0.21</title>
-            <pubDate>Mon, 14 Dec 2026 22:41:38 +0530</pubDate>
-            <link>https://wooshconnect.com</link>
-            <sparkle:version>39</sparkle:version>
-            <sparkle:shortVersionString>1.0.21</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Small fixes</h3>
-<p>Clearer wording about the USB cable: it's much faster than Wi-Fi, up to 40 MB/s.</p>
-]]></description>
-            <enclosure url="https://github.com/whiterabbit-vibe/wooshconnect-site/releases/download/mac/WooshConnect-1.0.21.dmg" length="5509618" type="application/octet-stream" sparkle:edSignature="dze+YyAz9liV7Idww2xdu3g2qB6zqPcz4xxOFgNFiFQU03z0ArLlNHWumsHcfXP5ooCaKVxSEYOKqDw/C1KVCQ=="/>
         </item>
     </channel>
 </rss>
