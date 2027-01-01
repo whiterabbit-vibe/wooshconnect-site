@@ -1447,10 +1447,6 @@ html:not(.js) .drum b:not(.on) { display: none; }
 .proof-row b small { font-size: .42em; color: var(--muted); letter-spacing: 0; font-weight: 500; }
 .proof-row li > span, .proof-row a > span { color: var(--muted); font-size: .9rem; }
 .proof-row a:hover > span { color: var(--mac); }
-.seen-in { margin: 1.4rem 0 0; text-align: center; color: var(--muted); font-size: .95rem; }
-.seen-in b { color: var(--ink); font-weight: 600; }
-.seen-in a { color: var(--mac); text-decoration: none; }
-.seen-in a:hover { text-decoration: underline; }
 @media (max-width: 760px) { .proof-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } .proof-row li:nth-child(3) { border-left: 0; } .proof-row li:nth-child(n+3) { border-top: 1px solid var(--hair); } }
 
 /* ---- Showcase ---- */
@@ -1709,6 +1705,13 @@ html:not(.js) .drum b:not(.on) { display: none; }
 .h-claimed em { font-style: normal; font-weight: 600; color: var(--ink); }
 .h-offer:hover { border-color: rgb(34 197 94 / .6); }
 .h-fine { margin-top: -.3rem; }
+/* "Featured on": only places that really cover or list the app. */
+.h-featured { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .55rem .6rem; font-size: .86rem; color: var(--muted); }
+.h-featured > span { margin-right: .2rem; }
+.h-featured a { display: inline-flex; align-items: center; gap: .45rem; min-height: 2.2rem; padding: 0 .9rem; border: 1px solid var(--hair); border-radius: 99px; background: #fff; color: var(--muted); text-decoration: none; transition: border-color .15s; }
+.h-featured b { color: var(--ink); font-weight: 650; letter-spacing: -.01em; }
+.h-featured a:hover { border-color: var(--mac); }
+@media (max-width: 480px) { .h-featured > span { flex-basis: 100%; margin: 0; } }
 @media (max-width: 520px) { .h-offer { border-radius: 18px; padding: .6rem .8rem; } }
 
 /* Features page: click a card to watch its clip big (site.js "clipbox"). */
