@@ -3,6 +3,20 @@
     <channel>
         <title>TwoPort</title>
         <item>
+            <title>1.0.25</title>
+            <pubDate>Fri, 01 Jan 2027 18:14:41 +0530</pubDate>
+            <link>https://wooshconnect.com</link>
+            <sparkle:version>44</sparkle:version>
+            <sparkle:shortVersionString>1.0.25</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>The cable connects, and stays connected</h3>
+<p>Plug the cable back in, or tap Disconnect and then Connect on the phone, and the Mac finds the phone again by itself.</p>
+<p>When a phone is away, the Browser window now simply says "Offline".</p>
+<p>Update the phone app too when its next version reaches Google Play. It has the other half of this fix.</p>
+]]></description>
+            <enclosure url="https://github.com/whiterabbit-vibe/wooshconnect-site/releases/download/mac/WooshConnect-1.0.25.dmg" length="6633015" type="application/octet-stream" sparkle:edSignature="HTfbyJ2V4UND/6dSfKy76yN+cIP9DyrTXYnPj4ncWz7061/g+i0fAns0WIBy5wQUdEg6ynA+vEgpEsZ+kRB5AA=="/>
+        </item>
+        <item>
             <title>1.0.24</title>
             <pubDate>Thu, 31 Dec 2026 15:52:31 +0530</pubDate>
             <link>https://wooshconnect.com</link>
@@ -26,19 +40,6 @@
 <p>A screenshot you edit and share before saving it now reaches your phone as a PNG, ready to open in Gallery, instead of a file the phone didn't recognise.</p>
 ]]></description>
             <enclosure url="https://github.com/whiterabbit-vibe/wooshconnect-site/releases/download/mac/WooshConnect-1.0.23.dmg" length="5548332" type="application/octet-stream" sparkle:edSignature="uhA1fdThXWJeoYO3G09QTXh8AufCbBME3j5bTATYuVA3XQHs8aNJLzQUTOV/MvuCDL9Vz3SND2mamXaqyy/qAA=="/>
-        </item>
-        <item>
-            <title>1.0.22</title>
-            <pubDate>Wed, 16 Dec 2026 00:06:28 +0530</pubDate>
-            <link>https://wooshconnect.com</link>
-            <sparkle:version>40</sparkle:version>
-            <sparkle:shortVersionString>1.0.22</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Paste into Finder works again</h3>
-<p>Copying a file from your phone and pressing ⌘V in a Finder folder works again on the newest macOS.</p>
-<p>The pairing code now opens wooshconnect.com when scanned with a phone's own camera.</p>
-]]></description>
-            <enclosure url="https://github.com/whiterabbit-vibe/wooshconnect-site/releases/download/mac/WooshConnect-1.0.22.dmg" length="5536739" type="application/octet-stream" sparkle:edSignature="Os6Lk5+7oah10WdE8l/V1odT4w1Ebvkp7yQnad8zowcHlncel/aS5SKoUiaJ8nOI0FXD/oYdSOYaA6TXoJG6DQ=="/>
         </item>
     </channel>
 </rss>
