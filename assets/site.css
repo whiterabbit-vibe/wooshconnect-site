@@ -1706,12 +1706,13 @@ html:not(.js) .drum b:not(.on) { display: none; }
 .h-offer:hover { border-color: rgb(34 197 94 / .6); }
 .h-fine { margin-top: -.3rem; }
 /* "Featured on": only places that really cover or list the app. */
-.h-featured { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .55rem .6rem; font-size: .86rem; color: var(--muted); }
-.h-featured > span { margin-right: .2rem; }
-.h-featured a { display: inline-flex; align-items: center; gap: .45rem; min-height: 2.2rem; padding: 0 .9rem; border: 1px solid var(--hair); border-radius: 99px; background: #fff; color: var(--muted); text-decoration: none; transition: border-color .15s; }
-.h-featured b { color: var(--ink); font-weight: 650; letter-spacing: -.01em; }
-.h-featured a:hover { border-color: var(--mac); }
-@media (max-width: 480px) { .h-featured > span { flex-basis: 100%; margin: 0; } }
+.h-featured { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .8rem 2rem; margin-top: 1rem; }
+.h-featured > span { font-size: .86rem; color: var(--muted); }
+.h-featured a { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; text-decoration: none; transition: opacity .15s; }
+.h-featured a:hover { opacity: .7; }
+.h-featured img { display: block; }
+.h-featured .peekwire { color: #0F172A; font-size: 1.28rem; font-weight: 700; letter-spacing: -.025em; line-height: 1; }
+@media (max-width: 480px) { .h-featured { gap: .1rem 1.8rem; } .h-featured > span { flex-basis: 100%; text-align: center; } }
 @media (max-width: 520px) { .h-offer { border-radius: 18px; padding: .6rem .8rem; } }
 
 /* Features page: click a card to watch its clip big (site.js "clipbox"). */
